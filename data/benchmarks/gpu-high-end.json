@@ -2,14 +2,14 @@
   "kind": "gpu",
   "source": "PassMark",
   "chart": "high_end",
-  "capturedAt": "2026-11-30T13:13:53.202Z",
+  "capturedAt": "2026-12-07T12:56:56.075Z",
   "updatedAtText": null,
   "itemCount": 763,
   "items": [
     {
       "rank": 1,
       "name": "GeForce RTX 5090 D",
-      "score": 42579,
+      "score": 42507,
       "relativeScore": 86,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5090+D&id=5898",
@@ -18,7 +18,7 @@
     {
       "rank": 2,
       "name": "GeForce RTX 5090",
-      "score": 39048,
+      "score": 39043,
       "relativeScore": 79,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5090&id=5725",
@@ -27,7 +27,7 @@
     {
       "rank": 3,
       "name": "GeForce RTX 4090",
-      "score": 38013,
+      "score": 38016,
       "relativeScore": 77,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4090&id=4606",
@@ -45,7 +45,7 @@
     {
       "rank": 5,
       "name": "GeForce RTX 5080",
-      "score": 35656,
+      "score": 35659,
       "relativeScore": 72,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5080&id=5721",
@@ -72,7 +72,7 @@
     {
       "rank": 8,
       "name": "GeForce RTX 4080",
-      "score": 34440,
+      "score": 34442,
       "relativeScore": 70,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4080&id=4622",
@@ -81,8 +81,8 @@
     {
       "rank": 9,
       "name": "GeForce RTX 4080 SUPER",
-      "score": 34220,
-      "relativeScore": 69,
+      "score": 34222,
+      "relativeScore": 70,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4080+SUPER&id=4984",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -90,7 +90,7 @@
     {
       "rank": 10,
       "name": "RTX PRO 4500 Blackwell",
-      "score": 33574,
+      "score": 33528,
       "relativeScore": 68,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+4500+Blackwell&id=6820",
@@ -100,7 +100,7 @@
       "rank": 11,
       "name": "nVidia L40-48Q",
       "score": 33270,
-      "relativeScore": 67,
+      "relativeScore": 68,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=nVidia+L40-48Q&id=7645",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -116,20 +116,20 @@
     },
     {
       "rank": 13,
-      "name": "GeForce RTX 5070 Ti",
-      "score": 32336,
+      "name": "RTX PRO 5000 Blackwell",
+      "score": 32458,
       "relativeScore": 66,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5070+Ti&id=5878",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+5000+Blackwell&id=6999",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
       "rank": 14,
-      "name": "RTX PRO 5000 Blackwell",
-      "score": 32291,
-      "relativeScore": 65,
+      "name": "GeForce RTX 5070 Ti",
+      "score": 32340,
+      "relativeScore": 66,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+5000+Blackwell&id=6999",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5070+Ti&id=5878",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -143,26 +143,26 @@
     },
     {
       "rank": 16,
-      "name": "GeForce RTX 4070 Ti SUPER",
-      "score": 31847,
-      "relativeScore": 65,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4070+Ti+SUPER&id=4980",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 17,
       "name": "RTX PRO 6000 Blackwell Max-Q Workstation Edition",
-      "score": 31831,
+      "score": 31879,
       "relativeScore": 65,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+6000+Blackwell+Max-Q+Workstation+Edition&id=6527",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
+      "rank": 17,
+      "name": "GeForce RTX 4070 Ti SUPER",
+      "score": 31849,
+      "relativeScore": 65,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4070+Ti+SUPER&id=4980",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
       "rank": 18,
       "name": "GeForce RTX 4070 Ti",
-      "score": 31512,
+      "score": 31517,
       "relativeScore": 64,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4070+Ti&id=4699",
@@ -171,7 +171,7 @@
     {
       "rank": 19,
       "name": "Radeon RX 7900 XTX",
-      "score": 31468,
+      "score": 31469,
       "relativeScore": 64,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7900+XTX&id=4644",
@@ -180,7 +180,7 @@
     {
       "rank": 20,
       "name": "RTX 5000 Ada Generation",
-      "score": 31241,
+      "score": 31176,
       "relativeScore": 63,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+5000+Ada+Generation&id=4935",
@@ -190,7 +190,7 @@
       "rank": 21,
       "name": "GeForce RTX 4090 D",
       "score": 30848,
-      "relativeScore": 62,
+      "relativeScore": 63,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4090+D&id=5012",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -198,7 +198,7 @@
     {
       "rank": 22,
       "name": "GeForce RTX 4070 SUPER",
-      "score": 29941,
+      "score": 29943,
       "relativeScore": 61,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4070+SUPER&id=4973",
@@ -216,7 +216,7 @@
     {
       "rank": 24,
       "name": "GeForce RTX 3090 Ti",
-      "score": 29176,
+      "score": 29180,
       "relativeScore": 59,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3090+Ti&id=4524",
@@ -225,7 +225,7 @@
     {
       "rank": 25,
       "name": "Radeon RX 7900 XT",
-      "score": 29138,
+      "score": 29139,
       "relativeScore": 59,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7900+XT&id=4646",
@@ -234,7 +234,7 @@
     {
       "rank": 26,
       "name": "GeForce RTX 5070",
-      "score": 28686,
+      "score": 28688,
       "relativeScore": 58,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5070&id=5940",
@@ -243,7 +243,7 @@
     {
       "rank": 27,
       "name": "RTX 6000 Ada Generation",
-      "score": 28452,
+      "score": 28548,
       "relativeScore": 58,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+6000+Ada+Generation&id=4768",
@@ -252,8 +252,8 @@
     {
       "rank": 28,
       "name": "GeForce RTX 5090 Laptop GPU",
-      "score": 28382,
-      "relativeScore": 57,
+      "score": 28416,
+      "relativeScore": 58,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5090+Laptop+GPU&id=5754",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -270,7 +270,7 @@
     {
       "rank": 30,
       "name": "Radeon RX 6950 XT",
-      "score": 28075,
+      "score": 28076,
       "relativeScore": 57,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6950+XT&id=4540",
@@ -297,7 +297,7 @@
     {
       "rank": 33,
       "name": "Radeon AI PRO R9700",
-      "score": 27654,
+      "score": 27675,
       "relativeScore": 56,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+AI+PRO+R9700&id=6850",
@@ -306,7 +306,7 @@
     {
       "rank": 34,
       "name": "Radeon RX 7900 GRE",
-      "score": 27453,
+      "score": 27456,
       "relativeScore": 56,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7900+GRE&id=4906",
@@ -314,20 +314,20 @@
     },
     {
       "rank": 35,
+      "name": "RTX PRO 4000 Blackwell",
+      "score": 27365,
+      "relativeScore": 55,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+4000+Blackwell&id=7095",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 36,
       "name": "nVidia L40",
       "score": 27355,
       "relativeScore": 55,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=nVidia+L40&id=4885",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 36,
-      "name": "RTX PRO 4000 Blackwell",
-      "score": 27322,
-      "relativeScore": 55,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+4000+Blackwell&id=7095",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -342,7 +342,7 @@
     {
       "rank": 38,
       "name": "GeForce RTX 4090 Laptop GPU",
-      "score": 27023,
+      "score": 27019,
       "relativeScore": 55,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4090+Laptop+GPU&id=4737",
@@ -351,7 +351,7 @@
     {
       "rank": 39,
       "name": "Radeon RX 9070 XT",
-      "score": 26931,
+      "score": 26933,
       "relativeScore": 55,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9070+XT&id=5956",
@@ -360,7 +360,7 @@
     {
       "rank": 40,
       "name": "GeForce RTX 4070",
-      "score": 26851,
+      "score": 26849,
       "relativeScore": 54,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4070&id=4795",
@@ -369,7 +369,7 @@
     {
       "rank": 41,
       "name": "GeForce RTX 3080 Ti",
-      "score": 26716,
+      "score": 26715,
       "relativeScore": 54,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3080+Ti&id=4409",
@@ -378,7 +378,7 @@
     {
       "rank": 42,
       "name": "Radeon RX 6900 XT",
-      "score": 26633,
+      "score": 26635,
       "relativeScore": 54,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6900+XT&id=4322",
@@ -405,7 +405,7 @@
     {
       "rank": 45,
       "name": "GeForce RTX 3090",
-      "score": 26457,
+      "score": 26458,
       "relativeScore": 54,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3090&id=4284",
@@ -414,7 +414,7 @@
     {
       "rank": 46,
       "name": "GeForce RTX 5080 Laptop GPU",
-      "score": 26363,
+      "score": 26370,
       "relativeScore": 53,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5080+Laptop+GPU&id=6099",
@@ -441,7 +441,7 @@
     {
       "rank": 49,
       "name": "Radeon RX 9070",
-      "score": 25366,
+      "score": 25380,
       "relativeScore": 51,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9070&id=5958",
@@ -450,7 +450,7 @@
     {
       "rank": 50,
       "name": "Radeon RX 6800 XT",
-      "score": 25123,
+      "score": 25129,
       "relativeScore": 51,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6800+XT&id=4312",
@@ -477,8 +477,8 @@
     {
       "rank": 53,
       "name": "GeForce RTX 3080",
-      "score": 24964,
-      "relativeScore": 50,
+      "score": 24962,
+      "relativeScore": 51,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3080&id=4282",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -487,7 +487,7 @@
       "rank": 54,
       "name": "MrIdd Device",
       "score": 24961,
-      "relativeScore": 50,
+      "relativeScore": 51,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=MrIdd+Device&id=5378",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -495,7 +495,7 @@
     {
       "rank": 55,
       "name": "GeForce RTX 4080 Laptop GPU",
-      "score": 24730,
+      "score": 24735,
       "relativeScore": 50,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4080+Laptop+GPU&id=4736",
@@ -503,20 +503,20 @@
     },
     {
       "rank": 56,
-      "name": "Radeon RX 7800 XT",
-      "score": 24478,
-      "relativeScore": 49,
+      "name": "RTX PRO 5000 Blackwell Generation Laptop GPU",
+      "score": 24511,
+      "relativeScore": 50,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7800+XT&id=4917",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+5000+Blackwell+Generation+Laptop+GPU&id=6785",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
       "rank": 57,
-      "name": "RTX PRO 5000 Blackwell Generation Laptop GPU",
-      "score": 24478,
-      "relativeScore": 49,
+      "name": "Radeon RX 7800 XT",
+      "score": 24480,
+      "relativeScore": 50,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+5000+Blackwell+Generation+Laptop+GPU&id=6785",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7800+XT&id=4917",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -540,7 +540,7 @@
     {
       "rank": 60,
       "name": "RTX 4000 Ada Generation",
-      "score": 23632,
+      "score": 23623,
       "relativeScore": 48,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+4000+Ada+Generation&id=4942",
@@ -567,7 +567,7 @@
     {
       "rank": 63,
       "name": "Radeon RX 9070 GRE",
-      "score": 23266,
+      "score": 23250,
       "relativeScore": 47,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9070+GRE&id=6421",
@@ -585,7 +585,7 @@
     {
       "rank": 65,
       "name": "GeForce RTX 3070 Ti",
-      "score": 23153,
+      "score": 23151,
       "relativeScore": 47,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3070+Ti&id=4413",
@@ -594,7 +594,7 @@
     {
       "rank": 66,
       "name": "RTX 5000 Ada Generation Laptop GPU",
-      "score": 23145,
+      "score": 23146,
       "relativeScore": 47,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+5000+Ada+Generation+Laptop+GPU&id=4807",
@@ -613,13 +613,22 @@
       "rank": 68,
       "name": "RTX 5000 Ada Generation Embedded GPU",
       "score": 23013,
-      "relativeScore": 46,
+      "relativeScore": 47,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+5000+Ada+Generation+Embedded+GPU&id=5277",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
       "rank": 69,
+      "name": "RTX PRO 4000 Blackwell Generation Laptop GPU",
+      "score": 22842,
+      "relativeScore": 46,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+4000+Blackwell+Generation+Laptop+GPU&id=6530",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 70,
       "name": "Radeon PRO W7700",
       "score": 22826,
       "relativeScore": 46,
@@ -628,21 +637,12 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "RTX A5000",
-      "score": 22820,
+      "score": 22808,
       "relativeScore": 46,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A5000&id=4390",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 71,
-      "name": "RTX PRO 4000 Blackwell Generation Laptop GPU",
-      "score": 22820,
-      "relativeScore": 46,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+4000+Blackwell+Generation+Laptop+GPU&id=6530",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -666,7 +666,7 @@
     {
       "rank": 74,
       "name": "RTX A6000",
-      "score": 22624,
+      "score": 22607,
       "relativeScore": 46,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A6000&id=4337",
@@ -675,7 +675,7 @@
     {
       "rank": 75,
       "name": "GeForce RTX 4060 Ti",
-      "score": 22594,
+      "score": 22591,
       "relativeScore": 46,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4060+Ti&id=4827",
@@ -684,7 +684,7 @@
     {
       "rank": 76,
       "name": "GeForce RTX 5070 Ti Laptop GPU",
-      "score": 22557,
+      "score": 22539,
       "relativeScore": 46,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5070+Ti+Laptop+GPU&id=6216",
@@ -693,8 +693,8 @@
     {
       "rank": 77,
       "name": "GeForce RTX 4060 Ti 16GB",
-      "score": 22517,
-      "relativeScore": 45,
+      "score": 22515,
+      "relativeScore": 46,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4060+Ti+16GB&id=4898",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -702,7 +702,7 @@
     {
       "rank": 78,
       "name": "Radeon RX 7900M",
-      "score": 22239,
+      "score": 22220,
       "relativeScore": 45,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7900M&id=4946",
@@ -711,7 +711,7 @@
     {
       "rank": 79,
       "name": "GeForce RTX 3070",
-      "score": 22059,
+      "score": 22057,
       "relativeScore": 45,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3070&id=4283",
@@ -738,7 +738,7 @@
     {
       "rank": 82,
       "name": "RTX 4000 Ada Generation Laptop GPU",
-      "score": 21746,
+      "score": 21738,
       "relativeScore": 44,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+4000+Ada+Generation+Laptop+GPU&id=4819",
@@ -747,7 +747,7 @@
     {
       "rank": 83,
       "name": "GeForce RTX 5060 Ti 8GB",
-      "score": 21737,
+      "score": 21706,
       "relativeScore": 44,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5060+Ti+8GB&id=6441",
@@ -765,7 +765,7 @@
     {
       "rank": 85,
       "name": "GeForce RTX 2080 Ti",
-      "score": 21395,
+      "score": 21396,
       "relativeScore": 43,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2080+Ti&id=3991",
@@ -783,7 +783,7 @@
     {
       "rank": 87,
       "name": "RTX PRO 3000 Blackwell Generation Laptop GPU",
-      "score": 20967,
+      "score": 20979,
       "relativeScore": 42,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+3000+Blackwell+Generation+Laptop+GPU&id=6377",
@@ -809,42 +809,51 @@
     },
     {
       "rank": 90,
+      "name": "Radeon PRO W6800",
+      "score": 20770,
+      "relativeScore": 42,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+PRO+W6800&id=4411",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 91,
       "name": "Radeon RX 6750 XT",
-      "score": 20711,
+      "score": 20707,
       "relativeScore": 42,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6750+XT&id=4543",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "RTX A4500",
-      "score": 20622,
+      "score": 20639,
       "relativeScore": 42,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A4500&id=4514",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "RTX 4000 SFF Ada Generation",
-      "score": 20619,
+      "score": 20609,
       "relativeScore": 42,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+4000+SFF+Ada+Generation&id=4801",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "GeForce RTX 5060",
-      "score": 20572,
+      "score": 20571,
       "relativeScore": 42,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5060&id=5602",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "Radeon RX 6750 GRE 12GB",
       "score": 20410,
       "relativeScore": 41,
@@ -853,16 +862,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "RTX PRO 2000 Blackwell",
-      "score": 20312,
+      "score": 20408,
       "relativeScore": 41,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+2000+Blackwell&id=6766",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "Radeon RX 9060 XT LP",
       "score": 20292,
       "relativeScore": 41,
@@ -871,27 +880,18 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "GeForce RTX 3060 Ti",
-      "score": 20206,
+      "score": 20205,
       "relativeScore": 41,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3060+Ti&id=4318",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 98,
-      "name": "Radeon PRO W6800",
-      "score": 20187,
-      "relativeScore": 41,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+PRO+W6800&id=4411",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
       "rank": 99,
       "name": "Radeon RX 9060 XT 16GB",
-      "score": 20146,
+      "score": 20148,
       "relativeScore": 41,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9060+XT+16GB&id=5957",
@@ -910,7 +910,7 @@
       "rank": 101,
       "name": "L40S",
       "score": 20076,
-      "relativeScore": 40,
+      "relativeScore": 41,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=L40S&id=5017",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -927,7 +927,7 @@
     {
       "rank": 103,
       "name": "Radeon RX 9060 XT 8GB",
-      "score": 19725,
+      "score": 19719,
       "relativeScore": 40,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9060+XT+8GB&id=6575",
@@ -936,7 +936,7 @@
     {
       "rank": 104,
       "name": "Radeon RX 6700 XT",
-      "score": 19713,
+      "score": 19715,
       "relativeScore": 40,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6700+XT&id=4369",
@@ -944,33 +944,24 @@
     },
     {
       "rank": 105,
-      "name": "Radeon 8065S",
-      "score": 19669,
-      "relativeScore": 40,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+8065S&id=8649",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 106,
       "name": "RTX 3500 Ada Generation Laptop GPU",
-      "score": 19592,
+      "score": 19587,
       "relativeScore": 40,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+3500+Ada+Generation+Laptop+GPU&id=4800",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 107,
+      "rank": 106,
       "name": "GeForce RTX 4060",
-      "score": 19477,
+      "score": 19475,
       "relativeScore": 39,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4060&id=4850",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 108,
+      "rank": 107,
       "name": "SMI USB Display",
       "score": 19462,
       "relativeScore": 39,
@@ -979,21 +970,30 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 109,
+      "rank": 108,
       "name": "GeForce RTX 4070 Laptop GPU",
-      "score": 19460,
+      "score": 19459,
       "relativeScore": 39,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4070+Laptop+GPU&id=4756",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 110,
+      "rank": 109,
       "name": "GeForce RTX 2080 SUPER",
-      "score": 19385,
+      "score": 19382,
       "relativeScore": 39,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2080+SUPER&id=4123",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 110,
+      "name": "Radeon 8065S",
+      "score": 19334,
+      "relativeScore": 39,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+8065S&id=8649",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -1017,7 +1017,7 @@
     {
       "rank": 113,
       "name": "RTX A4000",
-      "score": 19271,
+      "score": 19264,
       "relativeScore": 39,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A4000&id=4394",
@@ -1026,7 +1026,7 @@
     {
       "rank": 114,
       "name": "GeForce RTX 5070 Laptop GPU",
-      "score": 19184,
+      "score": 19183,
       "relativeScore": 39,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5070+Laptop+GPU&id=6260",
@@ -1053,7 +1053,7 @@
     {
       "rank": 117,
       "name": "GeForce RTX 3080 Ti Laptop GPU",
-      "score": 18788,
+      "score": 18790,
       "relativeScore": 38,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3080+Ti+Laptop+GPU&id=4491",
@@ -1062,7 +1062,7 @@
     {
       "rank": 118,
       "name": "NVIDIA TITAN Xp",
-      "score": 18740,
+      "score": 18731,
       "relativeScore": 38,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=NVIDIA+TITAN+Xp&id=3728",
@@ -1081,7 +1081,7 @@
       "rank": 120,
       "name": "spacedesk Adapter",
       "score": 18604,
-      "relativeScore": 37,
+      "relativeScore": 38,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=spacedesk+Adapter&id=3872",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1089,8 +1089,8 @@
     {
       "rank": 121,
       "name": "GeForce GTX 1080 Ti",
-      "score": 18597,
-      "relativeScore": 37,
+      "score": 18598,
+      "relativeScore": 38,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1080+Ti&id=3699",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1098,7 +1098,7 @@
     {
       "rank": 122,
       "name": "GeForce RTX 2080",
-      "score": 18563,
+      "score": 18562,
       "relativeScore": 37,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2080&id=3989",
@@ -1134,7 +1134,7 @@
     {
       "rank": 126,
       "name": "Radeon 8060S",
-      "score": 18055,
+      "score": 18071,
       "relativeScore": 36,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+8060S&id=5327",
@@ -1170,7 +1170,7 @@
     {
       "rank": 130,
       "name": "Radeon RX 9060",
-      "score": 17656,
+      "score": 17647,
       "relativeScore": 36,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9060&id=7294",
@@ -1180,7 +1180,7 @@
       "rank": 131,
       "name": "Radeon RX 7800M",
       "score": 17607,
-      "relativeScore": 35,
+      "relativeScore": 36,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7800M&id=5646",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1224,7 +1224,7 @@
     {
       "rank": 136,
       "name": "Radeon RX 7600 XT",
-      "score": 17370,
+      "score": 17374,
       "relativeScore": 35,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7600+XT&id=4982",
@@ -1233,7 +1233,7 @@
     {
       "rank": 137,
       "name": "GeForce RTX 4060 Laptop GPU",
-      "score": 17305,
+      "score": 17306,
       "relativeScore": 35,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4060+Laptop+GPU&id=4752",
@@ -1242,7 +1242,7 @@
     {
       "rank": 138,
       "name": "GeForce RTX 3070 Ti Laptop GPU",
-      "score": 17234,
+      "score": 17228,
       "relativeScore": 35,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3070+Ti+Laptop+GPU&id=4497",
@@ -1251,7 +1251,7 @@
     {
       "rank": 139,
       "name": "RTX A5500 Laptop GPU",
-      "score": 17172,
+      "score": 17188,
       "relativeScore": 35,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A5500+Laptop+GPU&id=4562",
@@ -1260,7 +1260,7 @@
     {
       "rank": 140,
       "name": "Barco MXRV-7100",
-      "score": 17147,
+      "score": 17122,
       "relativeScore": 35,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Barco+MXRV-7100&id=8296",
@@ -1269,7 +1269,7 @@
     {
       "rank": 141,
       "name": "Radeon RX 6650 XT",
-      "score": 17092,
+      "score": 17094,
       "relativeScore": 34,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6650+XT&id=4541",
@@ -1296,7 +1296,7 @@
     {
       "rank": 144,
       "name": "RTX 2000 Ada Generation",
-      "score": 16974,
+      "score": 16976,
       "relativeScore": 34,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+2000+Ada+Generation&id=5014",
@@ -1305,7 +1305,7 @@
     {
       "rank": 145,
       "name": "GeForce RTX 3060",
-      "score": 16874,
+      "score": 16871,
       "relativeScore": 34,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3060&id=6498",
@@ -1323,7 +1323,7 @@
     {
       "rank": 147,
       "name": "GeForce RTX 5060 Laptop GPU",
-      "score": 16805,
+      "score": 16793,
       "relativeScore": 34,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5060+Laptop+GPU&id=6330",
@@ -1341,7 +1341,7 @@
     {
       "rank": 149,
       "name": "RTX A4500 Laptop GPU",
-      "score": 16747,
+      "score": 16756,
       "relativeScore": 34,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A4500+Laptop+GPU&id=4565",
@@ -1359,7 +1359,7 @@
     {
       "rank": 151,
       "name": "GeForce RTX 5050",
-      "score": 16687,
+      "score": 16671,
       "relativeScore": 34,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5050&id=6668",
@@ -1377,7 +1377,7 @@
     {
       "rank": 153,
       "name": "Radeon RX 5700 XT 50th Anniversary",
-      "score": 16552,
+      "score": 16562,
       "relativeScore": 33,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+5700+XT+50th+Anniversary&id=4114",
@@ -1386,7 +1386,7 @@
     {
       "rank": 154,
       "name": "Radeon PRO W7600",
-      "score": 16473,
+      "score": 16523,
       "relativeScore": 33,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+PRO+W7600&id=4889",
@@ -1395,7 +1395,7 @@
     {
       "rank": 155,
       "name": "GeForce RTX 2060 SUPER",
-      "score": 16447,
+      "score": 16449,
       "relativeScore": 33,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2060+SUPER&id=4117",
@@ -1404,7 +1404,7 @@
     {
       "rank": 156,
       "name": "Radeon RX 6600 XT",
-      "score": 16446,
+      "score": 16447,
       "relativeScore": 33,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6600+XT&id=4444",
@@ -1422,7 +1422,7 @@
     {
       "rank": 158,
       "name": "Radeon RX 7600",
-      "score": 16435,
+      "score": 16437,
       "relativeScore": 33,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7600&id=4832",
@@ -1431,7 +1431,7 @@
     {
       "rank": 159,
       "name": "RTX PRO 2000 Blackwell Generation Laptop GPU",
-      "score": 16427,
+      "score": 16431,
       "relativeScore": 33,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+2000+Blackwell+Generation+Laptop+GPU&id=6259",
@@ -1440,7 +1440,7 @@
     {
       "rank": 160,
       "name": "RTX A5000 Laptop GPU",
-      "score": 16426,
+      "score": 16402,
       "relativeScore": 33,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A5000+Laptop+GPU&id=4416",
@@ -1448,20 +1448,20 @@
     },
     {
       "rank": 161,
+      "name": "RTX Spark N1X",
+      "score": 16262,
+      "relativeScore": 33,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+Spark+N1X&id=9462",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 162,
       "name": "Radeon VII",
       "score": 16178,
       "relativeScore": 33,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+VII&id=4050",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 162,
-      "name": "RTX Spark N1X",
-      "score": 16137,
-      "relativeScore": 32,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+Spark+N1X&id=9462",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -1494,7 +1494,7 @@
     {
       "rank": 166,
       "name": "GeForce RTX 2070",
-      "score": 16055,
+      "score": 16058,
       "relativeScore": 32,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2070&id=4001",
@@ -1503,7 +1503,7 @@
     {
       "rank": 167,
       "name": "GeForce RTX 3080 Laptop GPU",
-      "score": 16017,
+      "score": 16019,
       "relativeScore": 32,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3080+Laptop+GPU&id=4332",
@@ -1512,7 +1512,7 @@
     {
       "rank": 168,
       "name": "Radeon RX 5700 XT",
-      "score": 16013,
+      "score": 16012,
       "relativeScore": 32,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+5700+XT&id=4111",
@@ -1521,7 +1521,7 @@
     {
       "rank": 169,
       "name": "GeForce RTX 2060 12GB",
-      "score": 15913,
+      "score": 15904,
       "relativeScore": 32,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2060+12GB&id=4602",
@@ -1538,20 +1538,20 @@
     },
     {
       "rank": 171,
+      "name": "Radeon RX 7600S",
+      "score": 15648,
+      "relativeScore": 32,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7600S&id=4835",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 172,
       "name": "Radeon Pro Vega II",
       "score": 15618,
       "relativeScore": 31,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Pro+Vega+II&id=4189",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 172,
-      "name": "Radeon RX 7600S",
-      "score": 15608,
-      "relativeScore": 31,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7600S&id=4835",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -1566,7 +1566,7 @@
     {
       "rank": 174,
       "name": "Radeon RX 6800S",
-      "score": 15584,
+      "score": 15588,
       "relativeScore": 31,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6800S&id=4542",
@@ -1575,7 +1575,7 @@
     {
       "rank": 175,
       "name": "Radeon RX 7700S",
-      "score": 15485,
+      "score": 15495,
       "relativeScore": 31,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+7700S&id=4887",
@@ -1592,20 +1592,20 @@
     },
     {
       "rank": 177,
-      "name": "RTX 2000E Ada Generation",
-      "score": 15287,
-      "relativeScore": 31,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+2000E+Ada+Generation&id=5597",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 178,
       "name": "MPro Driver Device",
       "score": 15274,
       "relativeScore": 31,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=MPro+Driver+Device&id=9131",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 178,
+      "name": "GeForce RTX 3060 8GB",
+      "score": 15251,
+      "relativeScore": 31,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3060+8GB&id=4966",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -1619,17 +1619,17 @@
     },
     {
       "rank": 180,
-      "name": "GeForce RTX 3060 8GB",
-      "score": 15243,
+      "name": "RTX 2000E Ada Generation",
+      "score": 15199,
       "relativeScore": 31,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3060+8GB&id=4966",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+2000E+Ada+Generation&id=5597",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
       "rank": 181,
       "name": "Quadro RTX 5000",
-      "score": 15188,
+      "score": 15183,
       "relativeScore": 31,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+RTX+5000&id=4040",
@@ -1639,7 +1639,7 @@
       "rank": 182,
       "name": "Radeon Pro W5700X",
       "score": 15179,
-      "relativeScore": 30,
+      "relativeScore": 31,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Pro+W5700X&id=4641",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1674,7 +1674,7 @@
     {
       "rank": 186,
       "name": "GeForce RTX 3070 Laptop GPU",
-      "score": 14997,
+      "score": 14995,
       "relativeScore": 30,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3070+Laptop+GPU&id=4331",
@@ -1728,7 +1728,7 @@
     {
       "rank": 192,
       "name": "Quadro RTX 4000",
-      "score": 14818,
+      "score": 14823,
       "relativeScore": 30,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+RTX+4000&id=4053",
@@ -1737,7 +1737,7 @@
     {
       "rank": 193,
       "name": "RTX 2000 Ada Generation Laptop GPU",
-      "score": 14786,
+      "score": 14790,
       "relativeScore": 30,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+2000+Ada+Generation+Laptop+GPU&id=4785",
@@ -1764,8 +1764,8 @@
     {
       "rank": 196,
       "name": "GeForce GTX 1070 Ti",
-      "score": 14680,
-      "relativeScore": 29,
+      "score": 14681,
+      "relativeScore": 30,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1070+Ti&id=3842",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1773,7 +1773,7 @@
     {
       "rank": 197,
       "name": "Intel Arc Pro B60",
-      "score": 14621,
+      "score": 14622,
       "relativeScore": 29,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+Pro+B60&id=7155",
@@ -1782,7 +1782,7 @@
     {
       "rank": 198,
       "name": "RTX PRO 1000 Blackwell Generation Laptop GPU",
-      "score": 14585,
+      "score": 14578,
       "relativeScore": 29,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+1000+Blackwell+Generation+Laptop+GPU&id=6258",
@@ -1791,7 +1791,7 @@
     {
       "rank": 199,
       "name": "RTX A4000 Laptop GPU",
-      "score": 14529,
+      "score": 14527,
       "relativeScore": 29,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A4000+Laptop+GPU&id=4421",
@@ -1809,7 +1809,7 @@
     {
       "rank": 201,
       "name": "Intel Arc B570",
-      "score": 14274,
+      "score": 14303,
       "relativeScore": 29,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+B570&id=5652",
@@ -1827,8 +1827,8 @@
     {
       "rank": 203,
       "name": "GeForce RTX 4050 Laptop GPU",
-      "score": 14189,
-      "relativeScore": 28,
+      "score": 14191,
+      "relativeScore": 29,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+4050+Laptop+GPU&id=4763",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1837,7 +1837,7 @@
       "rank": 204,
       "name": "Radeon RX 5700",
       "score": 14186,
-      "relativeScore": 28,
+      "relativeScore": 29,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+5700&id=4107",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1845,7 +1845,7 @@
     {
       "rank": 205,
       "name": "Radeon Pro W5700",
-      "score": 14126,
+      "score": 14118,
       "relativeScore": 28,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Pro+W5700&id=4182",
@@ -1881,7 +1881,7 @@
     {
       "rank": 209,
       "name": "GeForce RTX 5050 Laptop GPU",
-      "score": 13950,
+      "score": 13956,
       "relativeScore": 28,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+5050+Laptop+GPU&id=6552",
@@ -1908,7 +1908,7 @@
     {
       "rank": 212,
       "name": "Radeon RX Vega 64",
-      "score": 13826,
+      "score": 13828,
       "relativeScore": 28,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+Vega+64&id=3808",
@@ -1917,7 +1917,7 @@
     {
       "rank": 213,
       "name": "Radeon RX 6600M",
-      "score": 13767,
+      "score": 13765,
       "relativeScore": 28,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6600M&id=4449",
@@ -1927,7 +1927,7 @@
       "rank": 214,
       "name": "Racer-Tech USB Display Device",
       "score": 13692,
-      "relativeScore": 27,
+      "relativeScore": 28,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Racer-Tech+USB+Display+Device&id=6747",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1936,7 +1936,7 @@
       "rank": 215,
       "name": "Radeon Pro Vega II Duo",
       "score": 13690,
-      "relativeScore": 27,
+      "relativeScore": 28,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Pro+Vega+II+Duo&id=4758",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
@@ -1971,7 +1971,7 @@
     {
       "rank": 219,
       "name": "RTX A2000 12GB",
-      "score": 13610,
+      "score": 13605,
       "relativeScore": 27,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A2000+12GB&id=4533",
@@ -1997,17 +1997,17 @@
     },
     {
       "rank": 222,
-      "name": "RTX A3000 12GB Laptop GPU",
-      "score": 13574,
+      "name": "RTX 2000 Ada Generation Embedded GPU",
+      "score": 13594,
       "relativeScore": 27,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A3000+12GB+Laptop+GPU&id=4503",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+2000+Ada+Generation+Embedded+GPU&id=5543",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
       "rank": 223,
       "name": "RTX 1000 Ada Generation Laptop GPU",
-      "score": 13574,
+      "score": 13575,
       "relativeScore": 27,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+1000+Ada+Generation+Laptop+GPU&id=5011",
@@ -2024,20 +2024,20 @@
     },
     {
       "rank": 225,
-      "name": "GeForce GTX 1070",
-      "score": 13510,
+      "name": "RTX A3000 12GB Laptop GPU",
+      "score": 13564,
       "relativeScore": 27,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1070&id=3521",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A3000+12GB+Laptop+GPU&id=4503",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
       "rank": 226,
-      "name": "RTX 2000 Ada Generation Embedded GPU",
-      "score": 13482,
+      "name": "GeForce GTX 1070",
+      "score": 13511,
       "relativeScore": 27,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+2000+Ada+Generation+Embedded+GPU&id=5543",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1070&id=3521",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -2070,7 +2070,7 @@
     {
       "rank": 230,
       "name": "Intel Arc A770",
-      "score": 13390,
+      "score": 13388,
       "relativeScore": 27,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+A770&id=4605",
@@ -2088,7 +2088,7 @@
     {
       "rank": 232,
       "name": "Radeon RX 5600 XT",
-      "score": 13369,
+      "score": 13367,
       "relativeScore": 27,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+5600+XT&id=4186",
@@ -2106,7 +2106,7 @@
     {
       "rank": 234,
       "name": "Radeon RX 6800M",
-      "score": 13310,
+      "score": 13311,
       "relativeScore": 27,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6800M&id=4415",
@@ -2123,20 +2123,20 @@
     },
     {
       "rank": 236,
+      "name": "Radeon PRO W7500",
+      "score": 13267,
+      "relativeScore": 27,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+PRO+W7500&id=4890",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 237,
       "name": "RTXA6000-1B",
       "score": 13260,
       "relativeScore": 27,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTXA6000-1B&id=8854",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 237,
-      "name": "Radeon PRO W7500",
-      "score": 13230,
-      "relativeScore": 27,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+PRO+W7500&id=4890",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -2160,7 +2160,7 @@
     {
       "rank": 240,
       "name": "GeForce RTX 2070 Super with Max-Q Design",
-      "score": 13103,
+      "score": 13112,
       "relativeScore": 26,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2070+Super+with+Max-Q+Design&id=4204",
@@ -2169,7 +2169,7 @@
     {
       "rank": 241,
       "name": "GeForce RTX 3060 Laptop GPU",
-      "score": 13093,
+      "score": 13092,
       "relativeScore": 26,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3060+Laptop+GPU&id=4342",
@@ -2187,7 +2187,7 @@
     {
       "rank": 243,
       "name": "Radeon RX Vega 56",
-      "score": 12911,
+      "score": 12909,
       "relativeScore": 26,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+Vega+56&id=3821",
@@ -2195,20 +2195,20 @@
     },
     {
       "rank": 244,
+      "name": "RTX PRO 500 Blackwell Generation Laptop GPU",
+      "score": 12888,
+      "relativeScore": 26,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+500+Blackwell+Generation+Laptop+GPU&id=6346",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 245,
       "name": "Tesla P100-PCIE-12GB",
       "score": 12887,
       "relativeScore": 26,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Tesla+P100-PCIE-12GB&id=5008",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 245,
-      "name": "RTX PRO 500 Blackwell Generation Laptop GPU",
-      "score": 12885,
-      "relativeScore": 26,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+PRO+500+Blackwell+Generation+Laptop+GPU&id=6346",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -2231,15 +2231,24 @@
     },
     {
       "rank": 248,
+      "name": "Radeon RX 9050 4GB",
+      "score": 12796,
+      "relativeScore": 26,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9050+4GB&id=9809",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 249,
       "name": "Quadro RTX 5000 with Max-Q Design",
-      "score": 12724,
+      "score": 12702,
       "relativeScore": 25,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+RTX+5000+with+Max-Q+Design&id=4144",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 249,
+      "rank": 250,
       "name": "Quadro P5000",
       "score": 12690,
       "relativeScore": 25,
@@ -2248,7 +2257,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 250,
+      "rank": 251,
       "name": "Radeon Vega Frontier Edition",
       "score": 12656,
       "relativeScore": 25,
@@ -2257,16 +2266,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 251,
+      "rank": 252,
       "name": "GeForce GTX 1660 SUPER",
-      "score": 12654,
+      "score": 12655,
       "relativeScore": 25,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1660+SUPER&id=4159",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 252,
+      "rank": 253,
       "name": "GRID RTX6000-1Q",
       "score": 12617,
       "relativeScore": 25,
@@ -2275,16 +2284,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 253,
+      "rank": 254,
       "name": "Intel Arc A750",
-      "score": 12613,
+      "score": 12612,
       "relativeScore": 25,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+A750&id=4612",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 254,
+      "rank": 255,
       "name": "Tesla V100-SXM2-16GB",
       "score": 12589,
       "relativeScore": 25,
@@ -2293,25 +2302,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 255,
+      "rank": 256,
       "name": "RTX A3000 Laptop GPU",
-      "score": 12550,
+      "score": 12556,
       "relativeScore": 25,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A3000+Laptop+GPU&id=4414",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 256,
+      "rank": 257,
       "name": "GeForce GTX 1660 Ti",
-      "score": 12536,
+      "score": 12535,
       "relativeScore": 25,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1660+Ti&id=4045",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 257,
+      "rank": 258,
       "name": "Quadro P5200 with Max-Q Design",
       "score": 12517,
       "relativeScore": 25,
@@ -2320,7 +2329,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 258,
+      "rank": 259,
       "name": "GeForce GTX TITAN X",
       "score": 12498,
       "relativeScore": 25,
@@ -2329,7 +2338,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 259,
+      "rank": 260,
       "name": "Radeon Pro WX 8200",
       "score": 12474,
       "relativeScore": 25,
@@ -2338,16 +2347,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 260,
+      "rank": 261,
       "name": "GeForce RTX 3050 8GB",
-      "score": 12446,
+      "score": 12443,
       "relativeScore": 25,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3050+8GB&id=4495",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 261,
+      "rank": 262,
+      "name": "GeForce RTX 2080 with Max-Q Design",
+      "score": 12420,
+      "relativeScore": 25,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2080+with+Max-Q+Design&id=4041",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 263,
       "name": "Radeon Pro 5700 XT",
       "score": 12411,
       "relativeScore": 25,
@@ -2356,16 +2374,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 262,
-      "name": "GeForce RTX 2080 with Max-Q Design",
-      "score": 12408,
-      "relativeScore": 25,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2080+with+Max-Q+Design&id=4041",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 263,
+      "rank": 264,
       "name": "GeForce RTX 2070 (Mobile)",
       "score": 12357,
       "relativeScore": 25,
@@ -2374,7 +2383,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 264,
+      "rank": 265,
       "name": "Tesla V100-PCIE-16GB",
       "score": 12328,
       "relativeScore": 25,
@@ -2383,7 +2392,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 265,
+      "rank": 266,
       "name": "Radeon RX 6850M",
       "score": 12274,
       "relativeScore": 25,
@@ -2392,7 +2401,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 266,
+      "rank": 267,
+      "name": "Radeon RX 5600 OEM",
+      "score": 12262,
+      "relativeScore": 25,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+5600+OEM&id=4640",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 268,
       "name": "Radeon Pro V520 MxGPU",
       "score": 12258,
       "relativeScore": 25,
@@ -2401,25 +2419,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 267,
-      "name": "Radeon RX 5600 OEM",
-      "score": 12256,
-      "relativeScore": 25,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+5600+OEM&id=4640",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 268,
+      "rank": 269,
       "name": "Intel Arc A580",
-      "score": 12064,
+      "score": 12067,
       "relativeScore": 24,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+A580&id=4940",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 269,
+      "rank": 270,
       "name": "Radeon Pro Vega 56",
       "score": 12060,
       "relativeScore": 24,
@@ -2428,7 +2437,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 270,
+      "rank": 271,
       "name": "Tesla T10",
       "score": 12057,
       "relativeScore": 24,
@@ -2437,7 +2446,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 271,
+      "rank": 272,
       "name": "Quadro RTX 4000 with Max-Q Design",
       "score": 12008,
       "relativeScore": 24,
@@ -2446,7 +2455,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 272,
+      "rank": 273,
       "name": "Radeon PRO W6600M",
       "score": 11998,
       "relativeScore": 24,
@@ -2455,7 +2464,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 273,
+      "rank": 274,
       "name": "AnyViewerIddDriver Device",
       "score": 11947,
       "relativeScore": 24,
@@ -2464,21 +2473,12 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 274,
+      "rank": 275,
       "name": "Intel Arc A770M",
       "score": 11932,
       "relativeScore": 24,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+A770M&id=4620",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 275,
-      "name": "Radeon RX 9050",
-      "score": 11899,
-      "relativeScore": 24,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9050&id=9526",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -2501,6 +2501,15 @@
     },
     {
       "rank": 278,
+      "name": "GeForce GTX 1080 with Max-Q Design",
+      "score": 11861,
+      "relativeScore": 24,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1080+with+Max-Q+Design&id=3784",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 279,
       "name": "GeForce RTX 3050 OEM",
       "score": 11860,
       "relativeScore": 24,
@@ -2509,25 +2518,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 279,
-      "name": "GeForce GTX 1080 with Max-Q Design",
-      "score": 11858,
+      "rank": 280,
+      "name": "Radeon RX 9050",
+      "score": 11855,
       "relativeScore": 24,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1080+with+Max-Q+Design&id=3784",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+9050&id=9526",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 280,
+      "rank": 281,
       "name": "EIZO Quadro MED-XN91",
       "score": 11748,
-      "relativeScore": 23,
+      "relativeScore": 24,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=EIZO+Quadro+MED-XN91&id=7388",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 281,
+      "rank": 282,
       "name": "GeForce RTX 3050 Laptop GPU",
       "score": 11719,
       "relativeScore": 23,
@@ -2536,7 +2545,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 282,
+      "rank": 283,
       "name": "Radeon Pro WX 9100",
       "score": 11715,
       "relativeScore": 23,
@@ -2545,7 +2554,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 283,
+      "rank": 284,
       "name": "Quadro M6000",
       "score": 11692,
       "relativeScore": 23,
@@ -2554,7 +2563,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 284,
+      "rank": 285,
       "name": "Quadro RTX 4000 (Mobile)",
       "score": 11675,
       "relativeScore": 23,
@@ -2563,7 +2572,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 285,
+      "rank": 286,
       "name": "Quadro P4200 with Max-Q Design",
       "score": 11623,
       "relativeScore": 23,
@@ -2572,7 +2581,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 286,
+      "rank": 287,
       "name": "GeForce GTX 1660",
       "score": 11612,
       "relativeScore": 23,
@@ -2581,7 +2590,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 287,
+      "rank": 288,
       "name": "Tesla P40",
       "score": 11596,
       "relativeScore": 23,
@@ -2590,7 +2599,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 288,
+      "rank": 289,
       "name": "Radeon RX 5600",
       "score": 11595,
       "relativeScore": 23,
@@ -2599,7 +2608,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 289,
+      "rank": 290,
       "name": "Radeon Pro 5700",
       "score": 11457,
       "relativeScore": 23,
@@ -2608,7 +2617,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 290,
+      "rank": 291,
       "name": "Mirage Driver",
       "score": 11444,
       "relativeScore": 23,
@@ -2617,7 +2626,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 291,
+      "rank": 292,
       "name": "Quadro M6000 24GB",
       "score": 11442,
       "relativeScore": 23,
@@ -2626,25 +2635,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 292,
+      "rank": 293,
       "name": "GeForce RTX 2070 with Max-Q Design",
-      "score": 11413,
+      "score": 11418,
       "relativeScore": 23,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2070+with+Max-Q+Design&id=4048",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 293,
+      "rank": 294,
       "name": "Quadro P4000",
-      "score": 11359,
+      "score": 11360,
       "relativeScore": 23,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+P4000&id=3719",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 294,
+      "rank": 295,
       "name": "GeForce RTX 2060 (Mobile)",
       "score": 11353,
       "relativeScore": 23,
@@ -2653,16 +2662,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 295,
+      "rank": 296,
       "name": "RTX 500 Ada Generation Laptop GPU",
-      "score": 11196,
+      "score": 11197,
       "relativeScore": 22,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+500+Ada+Generation+Laptop+GPU&id=5056",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 296,
+      "rank": 297,
       "name": "RTX A2000 Embedded GPU",
       "score": 11175,
       "relativeScore": 22,
@@ -2671,7 +2680,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 297,
+      "rank": 298,
       "name": "CMP 40HX",
       "score": 11115,
       "relativeScore": 22,
@@ -2680,7 +2689,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 298,
+      "rank": 299,
       "name": "Quadro P5200",
       "score": 11110,
       "relativeScore": 22,
@@ -2689,7 +2698,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 299,
+      "rank": 300,
       "name": "Radeon Pro Vega 48",
       "score": 11079,
       "relativeScore": 22,
@@ -2698,16 +2707,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 300,
+      "rank": 301,
       "name": "GeForce GTX 980",
-      "score": 11071,
+      "score": 11073,
       "relativeScore": 22,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+980&id=2953",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 301,
+      "rank": 302,
       "name": "Radeon Pro SSG",
       "score": 10972,
       "relativeScore": 22,
@@ -2716,7 +2725,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 302,
+      "rank": 303,
       "name": "Radeon RX 7600M",
       "score": 10937,
       "relativeScore": 22,
@@ -2725,16 +2734,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 303,
+      "rank": 304,
+      "name": "GeForce RTX 3050 A Laptop GPU",
+      "score": 10751,
+      "relativeScore": 21,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3050+A+Laptop+GPU&id=5172",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 305,
       "name": "RTX A1000",
-      "score": 10736,
+      "score": 10740,
       "relativeScore": 21,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A1000&id=5118",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 304,
+      "rank": 306,
       "name": "GeForce RTX 3050 6GB",
       "score": 10736,
       "relativeScore": 21,
@@ -2743,16 +2761,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 305,
-      "name": "GeForce RTX 3050 A Laptop GPU",
-      "score": 10725,
-      "relativeScore": 21,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3050+A+Laptop+GPU&id=5172",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 306,
+      "rank": 307,
       "name": "Tesla M40 24GB",
       "score": 10641,
       "relativeScore": 21,
@@ -2761,16 +2770,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 307,
+      "rank": 308,
       "name": "Quadro RTX 3000",
-      "score": 10612,
+      "score": 10613,
       "relativeScore": 21,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+RTX+3000&id=4119",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 308,
+      "rank": 309,
       "name": "Radeon 8040S",
       "score": 10578,
       "relativeScore": 21,
@@ -2779,7 +2788,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 309,
+      "rank": 310,
       "name": "Radeon V520 MxGPU",
       "score": 10474,
       "relativeScore": 21,
@@ -2788,7 +2797,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 310,
+      "rank": 311,
       "name": "GeForce GTX 1070 (Mobile)",
       "score": 10465,
       "relativeScore": 21,
@@ -2797,7 +2806,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 311,
+      "rank": 312,
       "name": "A40-48Q",
       "score": 10436,
       "relativeScore": 21,
@@ -2806,16 +2815,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 312,
+      "rank": 313,
       "name": "RTX A2000 8GB Laptop GPU",
-      "score": 10326,
+      "score": 10323,
       "relativeScore": 21,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A2000+8GB+Laptop+GPU&id=4553",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 313,
+      "rank": 314,
       "name": "Tesla M40",
       "score": 10220,
       "relativeScore": 20,
@@ -2824,7 +2833,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 314,
+      "rank": 315,
       "name": "Quadro P4200",
       "score": 10205,
       "relativeScore": 20,
@@ -2833,16 +2842,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 315,
+      "rank": 316,
       "name": "GeForce GTX 1650 SUPER",
-      "score": 10189,
+      "score": 10190,
       "relativeScore": 20,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1650+SUPER&id=4167",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 316,
+      "rank": 317,
       "name": "GeForce RTX 3050 6GB Laptop GPU",
       "score": 10128,
       "relativeScore": 20,
@@ -2851,43 +2860,43 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 317,
+      "rank": 318,
       "name": "GeForce GTX 1660 Ti (Mobile)",
-      "score": 10073,
+      "score": 10065,
       "relativeScore": 20,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1660+Ti+%28Mobile%29&id=4091",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 318,
+      "rank": 319,
       "name": "GeForce RTX 3050 Ti Laptop GPU",
-      "score": 10060,
+      "score": 10062,
       "relativeScore": 20,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3050+Ti+Laptop+GPU&id=4393",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 319,
+      "rank": 320,
       "name": "GeForce GTX 1060",
-      "score": 10009,
+      "score": 10008,
       "relativeScore": 20,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1060&id=3548",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 320,
+      "rank": 321,
       "name": "RTX A1000 6GB Laptop GPU",
-      "score": 10004,
+      "score": 9999,
       "relativeScore": 20,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A1000+6GB+Laptop+GPU&id=4804",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 321,
+      "rank": 322,
       "name": "Intel Arc Pro A60",
       "score": 9909,
       "relativeScore": 20,
@@ -2896,16 +2905,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 322,
+      "rank": 323,
+      "name": "RTX A1000 Embedded GPU",
+      "score": 9892,
+      "relativeScore": 20,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A1000+Embedded+GPU&id=4613",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 324,
       "name": "GeForce GTX 1060 3GB",
-      "score": 9859,
+      "score": 9860,
       "relativeScore": 20,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1060+3GB&id=3566",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 323,
+      "rank": 325,
       "name": "GRID P40-2B",
       "score": 9842,
       "relativeScore": 20,
@@ -2914,7 +2932,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 324,
+      "rank": 326,
       "name": "Intel Arc A730M",
       "score": 9808,
       "relativeScore": 20,
@@ -2923,7 +2941,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 325,
+      "rank": 327,
       "name": "Radeon R9 Fury + Fury X",
       "score": 9741,
       "relativeScore": 19,
@@ -2932,7 +2950,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 326,
+      "rank": 328,
+      "name": "GeForce GTX 1070 with Max-Q Design",
+      "score": 9734,
+      "relativeScore": 19,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1070+with+Max-Q+Design&id=3779",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 329,
       "name": "Tesla T4",
       "score": 9730,
       "relativeScore": 19,
@@ -2941,34 +2968,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 327,
-      "name": "GeForce GTX 1070 with Max-Q Design",
-      "score": 9729,
-      "relativeScore": 19,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1070+with+Max-Q+Design&id=3779",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 328,
-      "name": "RTX A1000 Embedded GPU",
-      "score": 9705,
-      "relativeScore": 19,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A1000+Embedded+GPU&id=4613",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 329,
+      "rank": 330,
       "name": "Intel Arc Pro B390 GPU",
-      "score": 9681,
+      "score": 9676,
       "relativeScore": 19,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+Pro+B390+GPU&id=8793",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 330,
+      "rank": 331,
       "name": "Radeon RX 6550M",
       "score": 9673,
       "relativeScore": 19,
@@ -2977,7 +2986,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 331,
+      "rank": 332,
       "name": "GeForce GTX 970",
       "score": 9634,
       "relativeScore": 19,
@@ -2986,25 +2995,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 332,
+      "rank": 333,
       "name": "Radeon RX 6500 XT",
-      "score": 9620,
+      "score": 9621,
       "relativeScore": 19,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6500+XT&id=4488",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 333,
+      "rank": 334,
       "name": "GeForce RTX 2060 with Max-Q Design",
-      "score": 9590,
+      "score": 9592,
       "relativeScore": 19,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+2060+with+Max-Q+Design&id=4199",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 334,
+      "rank": 335,
       "name": "Radeon RX Vega Ryzen 5 5600GT",
       "score": 9558,
       "relativeScore": 19,
@@ -3013,21 +3022,12 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 335,
+      "rank": 336,
       "name": "GeForce RTX 3050 4GB Laptop GPU",
-      "score": 9496,
+      "score": 9497,
       "relativeScore": 19,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+RTX+3050+4GB+Laptop+GPU&id=4408",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 336,
-      "name": "Radeon R9 Fury",
-      "score": 9493,
-      "relativeScore": 19,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+R9+Fury&id=3256",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -3050,6 +3050,15 @@
     },
     {
       "rank": 339,
+      "name": "Radeon R9 Fury",
+      "score": 9471,
+      "relativeScore": 19,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+R9+Fury&id=3256",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 340,
       "name": "Ryzen 9 4900HSS with Radeon Graphics",
       "score": 9461,
       "relativeScore": 19,
@@ -3058,7 +3067,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 340,
+      "rank": 341,
       "name": "Intel Arc GPU",
       "score": 9446,
       "relativeScore": 19,
@@ -3067,43 +3076,43 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 341,
+      "rank": 342,
       "name": "Quadro P2200",
-      "score": 9421,
+      "score": 9422,
       "relativeScore": 19,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+P2200&id=4133",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 342,
+      "rank": 343,
       "name": "RTX A2000 Laptop GPU",
-      "score": 9391,
+      "score": 9393,
       "relativeScore": 19,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A2000+Laptop+GPU&id=4438",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 343,
+      "rank": 344,
       "name": "RTX A1000 Laptop GPU",
-      "score": 9384,
+      "score": 9385,
       "relativeScore": 19,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A1000+Laptop+GPU&id=4558",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 344,
+      "rank": 345,
       "name": "Quadro M5000",
-      "score": 9376,
+      "score": 9383,
       "relativeScore": 19,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+M5000&id=3369",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 345,
+      "rank": 346,
       "name": "Radeon R9 Fury X",
       "score": 9367,
       "relativeScore": 19,
@@ -3112,16 +3121,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 346,
+      "rank": 347,
       "name": "Radeon RX 590",
-      "score": 9272,
+      "score": 9273,
       "relativeScore": 18,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+590&id=4025",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 347,
+      "rank": 348,
       "name": "GeForce GTX 1060 5GB",
       "score": 9246,
       "relativeScore": 18,
@@ -3130,7 +3139,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 348,
+      "rank": 349,
       "name": "GRID P40-2Q",
       "score": 9201,
       "relativeScore": 18,
@@ -3139,7 +3148,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 349,
+      "rank": 350,
       "name": "A10-12Q",
       "score": 9192,
       "relativeScore": 18,
@@ -3148,7 +3157,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 350,
+      "rank": 351,
       "name": "Radeon R9 390X",
       "score": 9190,
       "relativeScore": 18,
@@ -3157,7 +3166,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 351,
+      "rank": 352,
       "name": "Radeon Pro 5600M",
       "score": 9179,
       "relativeScore": 18,
@@ -3166,7 +3175,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 352,
+      "rank": 353,
       "name": "GeForce GTX TITAN Black",
       "score": 9175,
       "relativeScore": 18,
@@ -3175,7 +3184,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 353,
+      "rank": 354,
       "name": "Quadro P3200 with Max-Q Design",
       "score": 9168,
       "relativeScore": 18,
@@ -3184,7 +3193,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 354,
+      "rank": 355,
       "name": "Tesla P4",
       "score": 9134,
       "relativeScore": 18,
@@ -3193,7 +3202,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 355,
+      "rank": 356,
       "name": "RTX PRO 500 Blackwell Embedded GPU",
       "score": 9131,
       "relativeScore": 18,
@@ -3202,7 +3211,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 356,
+      "rank": 357,
       "name": "Inspiration CG620 MxGPU",
       "score": 9106,
       "relativeScore": 18,
@@ -3211,7 +3220,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 357,
+      "rank": 358,
       "name": "Quadro P4000 with Max-Q Design",
       "score": 9083,
       "relativeScore": 18,
@@ -3220,7 +3229,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 358,
+      "rank": 359,
       "name": "Radeon RX 5500 XT",
       "score": 9039,
       "relativeScore": 18,
@@ -3229,7 +3238,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 359,
+      "rank": 360,
       "name": "EIZO Quadro MED-XN72",
       "score": 9037,
       "relativeScore": 18,
@@ -3238,7 +3247,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 360,
+      "rank": 361,
       "name": "RTX A4500 Embedded GPU",
       "score": 9023,
       "relativeScore": 18,
@@ -3247,7 +3256,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 361,
+      "rank": 362,
       "name": "Intel Arc B390 GPU",
       "score": 9010,
       "relativeScore": 18,
@@ -3256,7 +3265,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 362,
+      "rank": 363,
       "name": "Intel Arc Pro B370 GPU",
       "score": 8971,
       "relativeScore": 18,
@@ -3265,7 +3274,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 363,
+      "rank": 364,
       "name": "Radeon Pro W5500",
       "score": 8938,
       "relativeScore": 18,
@@ -3274,7 +3283,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 364,
+      "rank": 365,
       "name": "Intel Arc B390 GPU RI",
       "score": 8902,
       "relativeScore": 18,
@@ -3283,7 +3292,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 365,
+      "rank": 366,
       "name": "GeForce GTX TITAN Z",
       "score": 8897,
       "relativeScore": 18,
@@ -3292,7 +3301,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 366,
+      "rank": 367,
       "name": "Radeon RX 5600M",
       "score": 8829,
       "relativeScore": 18,
@@ -3301,7 +3310,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 367,
+      "rank": 368,
       "name": "Radeon R9 295X2",
       "score": 8816,
       "relativeScore": 18,
@@ -3310,7 +3319,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 368,
+      "rank": 369,
       "name": "Radeon RX 5500",
       "score": 8815,
       "relativeScore": 18,
@@ -3319,7 +3328,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 369,
+      "rank": 370,
       "name": "Radeon RX 580",
       "score": 8781,
       "relativeScore": 17,
@@ -3328,7 +3337,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 370,
+      "rank": 371,
       "name": "Radeon R9 390",
       "score": 8748,
       "relativeScore": 17,
@@ -3337,7 +3346,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 371,
+      "rank": 372,
       "name": "L40S-12Q",
       "score": 8601,
       "relativeScore": 17,
@@ -3346,48 +3355,39 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 372,
+      "rank": 373,
       "name": "GeForce GTX 1660 Ti with Max-Q Design",
-      "score": 8593,
+      "score": 8590,
       "relativeScore": 17,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1660+Ti+with+Max-Q+Design&id=4082",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 373,
+      "rank": 374,
       "name": "Quadro P3200",
-      "score": 8540,
+      "score": 8543,
       "relativeScore": 17,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+P3200&id=3942",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 374,
+      "rank": 375,
       "name": "Radeon RX 480",
-      "score": 8524,
+      "score": 8523,
       "relativeScore": 17,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+480&id=3533",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 375,
+      "rank": 376,
       "name": "GRID RTX6000-1B",
       "score": 8473,
       "relativeScore": 17,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GRID+RTX6000-1B&id=4855",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 376,
-      "name": "Intel Arc B370 GPU",
-      "score": 8471,
-      "relativeScore": 17,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+B370+GPU&id=7972",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -3401,15 +3401,24 @@
     },
     {
       "rank": 378,
+      "name": "Intel Arc B370 GPU",
+      "score": 8445,
+      "relativeScore": 17,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+B370+GPU&id=7972",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 379,
       "name": "Radeon R9 290X",
-      "score": 8434,
+      "score": 8429,
       "relativeScore": 17,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+R9+290X&id=4263",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 379,
+      "rank": 380,
       "name": "Miracast display port driver V3",
       "score": 8422,
       "relativeScore": 17,
@@ -3418,7 +3427,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 380,
+      "rank": 381,
       "name": "Radeon R9 290X / 390X",
       "score": 8380,
       "relativeScore": 17,
@@ -3427,7 +3436,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 381,
+      "rank": 382,
       "name": "Radeon PRO W6400",
       "score": 8365,
       "relativeScore": 17,
@@ -3436,16 +3445,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 382,
+      "rank": 383,
       "name": "Radeon RX590 GME",
-      "score": 8261,
+      "score": 8260,
       "relativeScore": 16,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX590+GME&id=4290",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 383,
+      "rank": 384,
       "name": "Tesla V100-PCIE-32GB",
       "score": 8260,
       "relativeScore": 16,
@@ -3454,7 +3463,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 384,
+      "rank": 385,
       "name": "GeForce GTX Titan",
       "score": 8204,
       "relativeScore": 16,
@@ -3463,7 +3472,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 385,
+      "rank": 386,
       "name": "GeForce GTX 1060 (Mobile)",
       "score": 8160,
       "relativeScore": 16,
@@ -3472,7 +3481,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 386,
+      "rank": 387,
       "name": "Radeon R9 290 / 390",
       "score": 8150,
       "relativeScore": 16,
@@ -3481,7 +3490,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 387,
+      "rank": 388,
       "name": "Radeon R9 290",
       "score": 8127,
       "relativeScore": 16,
@@ -3490,7 +3499,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 388,
+      "rank": 389,
       "name": "Quadro K6000",
       "score": 8088,
       "relativeScore": 16,
@@ -3499,16 +3508,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 389,
+      "rank": 390,
       "name": "Radeon 890M",
-      "score": 8053,
+      "score": 8052,
       "relativeScore": 16,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+890M&id=5113",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 390,
+      "rank": 391,
       "name": "Quadro RTX 3000 with Max-Q Design",
       "score": 8028,
       "relativeScore": 16,
@@ -3517,7 +3526,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 391,
+      "rank": 392,
       "name": "Intel Arc A530M",
       "score": 8010,
       "relativeScore": 16,
@@ -3526,7 +3535,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 392,
+      "rank": 393,
       "name": "Ryzen 9 6900HS",
       "score": 8005,
       "relativeScore": 16,
@@ -3535,16 +3544,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 393,
+      "rank": 394,
       "name": "GeForce GTX 780",
-      "score": 7981,
+      "score": 7982,
       "relativeScore": 16,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+780&id=2525",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 394,
+      "rank": 395,
       "name": "Quadro M5500",
       "score": 7915,
       "relativeScore": 16,
@@ -3553,16 +3562,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 395,
+      "rank": 396,
       "name": "Radeon RX 470/570",
-      "score": 7904,
+      "score": 7903,
       "relativeScore": 16,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+470%2F570&id=3558",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 396,
+      "rank": 397,
       "name": "L40-8Q",
       "score": 7900,
       "relativeScore": 16,
@@ -3571,7 +3580,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 397,
+      "rank": 398,
       "name": "Radeon Pro 5500 XT",
       "score": 7895,
       "relativeScore": 16,
@@ -3580,34 +3589,34 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 398,
+      "rank": 399,
       "name": "GeForce GTX 1650",
-      "score": 7860,
+      "score": 7861,
       "relativeScore": 16,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1650&id=4078",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 399,
+      "rank": 400,
       "name": "NVIDIA T1200 Laptop GPU",
-      "score": 7829,
-      "relativeScore": 15,
+      "score": 7831,
+      "relativeScore": 16,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=NVIDIA+T1200+Laptop+GPU&id=4422",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 400,
+      "rank": 401,
       "name": "Ryzen 5 4600HS with Radeon Graphics",
       "score": 7824,
-      "relativeScore": 15,
+      "relativeScore": 16,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Ryzen+5+4600HS+with+Radeon+Graphics&id=4277",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 401,
+      "rank": 402,
       "name": "Qualcomm Adreno X2-90 GPU",
       "score": 7810,
       "relativeScore": 15,
@@ -3616,7 +3625,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 402,
+      "rank": 403,
       "name": "Ryzen 7 8845HS with Radeon 780M",
       "score": 7766,
       "relativeScore": 15,
@@ -3625,16 +3634,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 403,
+      "rank": 404,
       "name": "Radeon RX 6400",
-      "score": 7754,
+      "score": 7755,
       "relativeScore": 15,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6400&id=4536",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 404,
+      "rank": 405,
       "name": "Radeon Pro 580",
       "score": 7753,
       "relativeScore": 15,
@@ -3643,16 +3652,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 405,
+      "rank": 406,
       "name": "GeForce GTX 1060 with Max-Q Design",
-      "score": 7750,
+      "score": 7751,
       "relativeScore": 15,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1060+with+Max-Q+Design&id=3769",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 406,
+      "rank": 407,
       "name": "GeForce RTX 2050",
       "score": 7733,
       "relativeScore": 15,
@@ -3661,25 +3670,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 407,
+      "rank": 408,
       "name": "Radeon RX 6500",
-      "score": 7704,
+      "score": 7712,
       "relativeScore": 15,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6500&id=4843",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 408,
+      "rank": 409,
       "name": "NVIDIA T1000 8GB",
-      "score": 7689,
+      "score": 7690,
       "relativeScore": 15,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=NVIDIA+T1000+8GB&id=4513",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 409,
+      "rank": 410,
       "name": "Radeon Pro WX 7100",
       "score": 7688,
       "relativeScore": 15,
@@ -3688,7 +3697,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 410,
+      "rank": 411,
       "name": "nVidia L40S-4Q",
       "score": 7687,
       "relativeScore": 15,
@@ -3697,7 +3706,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 411,
+      "rank": 412,
       "name": "Radeon RX 780",
       "score": 7658,
       "relativeScore": 15,
@@ -3706,7 +3715,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 412,
+      "rank": 413,
       "name": "NVIDIA T1000",
       "score": 7638,
       "relativeScore": 15,
@@ -3715,7 +3724,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 413,
+      "rank": 414,
       "name": "Tesla P100-PCIE-16GB",
       "score": 7614,
       "relativeScore": 15,
@@ -3724,16 +3733,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 414,
+      "rank": 415,
       "name": "Radeon RX 580 2048SP",
-      "score": 7611,
+      "score": 7613,
       "relativeScore": 15,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+580+2048SP&id=4049",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 415,
+      "rank": 416,
       "name": "Radeon RX 5300",
       "score": 7603,
       "relativeScore": 15,
@@ -3742,16 +3751,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 416,
+      "rank": 417,
       "name": "Radeon 880M",
-      "score": 7592,
+      "score": 7584,
       "relativeScore": 15,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+880M&id=5123",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 417,
+      "rank": 418,
       "name": "EPSON Projector Support Driver for UD",
       "score": 7579,
       "relativeScore": 15,
@@ -3760,16 +3769,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 418,
+      "rank": 419,
       "name": "GeForce GTX 1650 Ti",
-      "score": 7543,
+      "score": 7542,
       "relativeScore": 15,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1650+Ti&id=4195",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 419,
+      "rank": 420,
       "name": "Radeon Pro 580X",
       "score": 7540,
       "relativeScore": 15,
@@ -3778,7 +3787,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 420,
+      "rank": 421,
       "name": "GRID P40-8Q",
       "score": 7507,
       "relativeScore": 15,
@@ -3787,7 +3796,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 421,
+      "rank": 422,
       "name": "MacroSilicon USB Display",
       "score": 7460,
       "relativeScore": 15,
@@ -3796,7 +3805,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 422,
+      "rank": 423,
       "name": "Radeon RX 580X",
       "score": 7427,
       "relativeScore": 15,
@@ -3805,16 +3814,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 423,
+      "rank": 424,
       "name": "GeForce GTX 980M",
-      "score": 7396,
+      "score": 7400,
       "relativeScore": 15,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+980M&id=2976",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 424,
+      "rank": 425,
       "name": "Radeon Pro W5500X",
       "score": 7351,
       "relativeScore": 15,
@@ -3823,7 +3832,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 425,
+      "rank": 426,
       "name": "Radeon PRO V710 MxGPU",
       "score": 7298,
       "relativeScore": 14,
@@ -3832,16 +3841,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 426,
+      "rank": 427,
       "name": "Radeon RX 6500M",
-      "score": 7279,
+      "score": 7282,
       "relativeScore": 14,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+6500M&id=4599",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 427,
+      "rank": 428,
       "name": "Quadro T2000",
       "score": 7260,
       "relativeScore": 14,
@@ -3850,7 +3859,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 428,
+      "rank": 429,
       "name": "EIZO Quadro MED-XN71",
       "score": 7245,
       "relativeScore": 14,
@@ -3859,7 +3868,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 429,
+      "rank": 430,
       "name": "RadeonT 660M Ryzen 5 6600H",
       "score": 7115,
       "relativeScore": 14,
@@ -3868,7 +3877,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 430,
+      "rank": 431,
       "name": "FirePro W9100",
       "score": 7098,
       "relativeScore": 14,
@@ -3877,7 +3886,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 431,
+      "rank": 432,
       "name": "Radeon Pro 5300",
       "score": 7076,
       "relativeScore": 14,
@@ -3886,7 +3895,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 432,
+      "rank": 433,
       "name": "GRID P40-24Q",
       "score": 7057,
       "relativeScore": 14,
@@ -3895,16 +3904,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 433,
+      "rank": 434,
       "name": "RadeonT 780M",
-      "score": 7033,
+      "score": 7030,
       "relativeScore": 14,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RadeonT+780M&id=4897",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 434,
+      "rank": 435,
       "name": "Quadro P2000",
       "score": 7008,
       "relativeScore": 14,
@@ -3913,7 +3922,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 435,
+      "rank": 436,
       "name": "Ryzen 7 4800HS with Radeon Graphics",
       "score": 6999,
       "relativeScore": 14,
@@ -3922,7 +3931,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 436,
+      "rank": 437,
       "name": "NVIDIA T600 Laptop GPU",
       "score": 6989,
       "relativeScore": 14,
@@ -3931,7 +3940,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 437,
+      "rank": 438,
       "name": "GeForce GTX 1650 (Mobile)",
       "score": 6968,
       "relativeScore": 14,
@@ -3940,25 +3949,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 438,
+      "rank": 439,
       "name": "Quadro T2000 with Max-Q Design",
-      "score": 6963,
+      "score": 6964,
       "relativeScore": 14,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+T2000+with+Max-Q+Design&id=4218",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 439,
+      "rank": 440,
       "name": "Quadro M5000M",
-      "score": 6857,
-      "relativeScore": 14,
+      "score": 6841,
+      "relativeScore": 13,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+M5000M&id=3408",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 440,
+      "rank": 441,
       "name": "Radeon Ryzen 9 6900HS",
       "score": 6823,
       "relativeScore": 13,
@@ -3967,7 +3976,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 441,
+      "rank": 442,
       "name": "Tesla M60",
       "score": 6817,
       "relativeScore": 13,
@@ -3976,7 +3985,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 442,
+      "rank": 443,
       "name": "Ryzen 9 4900HS with Radeon Graphics",
       "score": 6791,
       "relativeScore": 13,
@@ -3985,7 +3994,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 443,
+      "rank": 444,
       "name": "L40S-16Q",
       "score": 6769,
       "relativeScore": 13,
@@ -3994,7 +4003,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 444,
+      "rank": 445,
       "name": "extension Adapter",
       "score": 6726,
       "relativeScore": 13,
@@ -4003,7 +4012,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 445,
+      "rank": 446,
       "name": "A10-8Q",
       "score": 6720,
       "relativeScore": 13,
@@ -4012,16 +4021,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 446,
+      "rank": 447,
       "name": "Radeon 780M",
-      "score": 6712,
+      "score": 6711,
       "relativeScore": 13,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+780M&id=4818",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 447,
+      "rank": 448,
       "name": "L40S-2B",
       "score": 6711,
       "relativeScore": 13,
@@ -4030,7 +4039,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 448,
+      "rank": 449,
       "name": "GeForce GTX 970XM FORCE",
       "score": 6707,
       "relativeScore": 13,
@@ -4039,7 +4048,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 449,
+      "rank": 450,
       "name": "Radeon Pro 5500M",
       "score": 6688,
       "relativeScore": 13,
@@ -4048,7 +4057,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 450,
+      "rank": 451,
       "name": "Radeon R9 285",
       "score": 6680,
       "relativeScore": 13,
@@ -4057,7 +4066,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 451,
+      "rank": 452,
       "name": "P106-100",
       "score": 6676,
       "relativeScore": 13,
@@ -4066,7 +4075,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 452,
+      "rank": 453,
       "name": "Quadro M4000",
       "score": 6675,
       "relativeScore": 13,
@@ -4075,7 +4084,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 453,
+      "rank": 454,
       "name": "FirePro W8100",
       "score": 6641,
       "relativeScore": 13,
@@ -4084,7 +4093,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 454,
+      "rank": 455,
       "name": "Tesla M6",
       "score": 6637,
       "relativeScore": 13,
@@ -4093,16 +4102,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 455,
+      "rank": 456,
       "name": "GeForce GTX 1650 Ti with Max-Q Design",
-      "score": 6620,
+      "score": 6615,
       "relativeScore": 13,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1650+Ti+with+Max-Q+Design&id=4209",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 456,
+      "rank": 457,
       "name": "Radeon RX 6450M",
       "score": 6601,
       "relativeScore": 13,
@@ -4111,7 +4120,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 457,
+      "rank": 458,
       "name": "L40S-6Q",
       "score": 6588,
       "relativeScore": 13,
@@ -4120,7 +4129,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 458,
+      "rank": 459,
       "name": "Intel Arc Pro 140T GPU",
       "score": 6579,
       "relativeScore": 13,
@@ -4129,7 +4138,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 459,
+      "rank": 460,
       "name": "L4-8Q",
       "score": 6574,
       "relativeScore": 13,
@@ -4138,7 +4147,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 460,
+      "rank": 461,
       "name": "Intel Arc 140T GPU",
       "score": 6571,
       "relativeScore": 13,
@@ -4147,7 +4156,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 461,
+      "rank": 462,
       "name": "GRID P40-3Q",
       "score": 6570,
       "relativeScore": 13,
@@ -4156,7 +4165,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 462,
+      "rank": 463,
       "name": "RTX A500 Laptop GPU",
       "score": 6569,
       "relativeScore": 13,
@@ -4165,25 +4174,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 463,
+      "rank": 464,
       "name": "Quadro T1000 with Max-Q Design",
-      "score": 6565,
+      "score": 6568,
       "relativeScore": 13,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+T1000+with+Max-Q+Design&id=4295",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 464,
+      "rank": 465,
       "name": "Radeon RX Vega M GH",
-      "score": 6563,
+      "score": 6568,
       "relativeScore": 13,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+Vega+M+GH&id=3915",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 465,
+      "rank": 466,
       "name": "Quadro T1000",
       "score": 6537,
       "relativeScore": 13,
@@ -4192,7 +4201,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 466,
+      "rank": 467,
       "name": "GRID RTX6000-24Q",
       "score": 6521,
       "relativeScore": 13,
@@ -4201,7 +4210,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 467,
+      "rank": 468,
       "name": "GRID P40-2B4",
       "score": 6501,
       "relativeScore": 13,
@@ -4210,7 +4219,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 468,
+      "rank": 469,
       "name": "LuminonCore IDDCX Adapter",
       "score": 6479,
       "relativeScore": 13,
@@ -4219,16 +4228,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 469,
+      "rank": 470,
       "name": "AMD Ryzen Z1 Extreme",
-      "score": 6420,
+      "score": 6419,
       "relativeScore": 13,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=AMD+Ryzen+Z1+Extreme&id=4918",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 470,
+      "rank": 471,
       "name": "NVIDIA T600",
       "score": 6389,
       "relativeScore": 13,
@@ -4237,16 +4246,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 471,
+      "rank": 472,
       "name": "GeForce GTX 1650 with Max-Q Design",
-      "score": 6380,
+      "score": 6383,
       "relativeScore": 13,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1650+with+Max-Q+Design&id=4104",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 472,
+      "rank": 473,
       "name": "GeForce GTX 1050 Ti",
       "score": 6369,
       "relativeScore": 13,
@@ -4255,7 +4264,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 473,
+      "rank": 474,
       "name": "Quadro P3000",
       "score": 6347,
       "relativeScore": 12,
@@ -4264,16 +4273,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 474,
+      "rank": 475,
       "name": "Intel Arc A380",
-      "score": 6340,
+      "score": 6343,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+A380&id=4568",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 475,
+      "rank": 476,
       "name": "Radeon Pro 570",
       "score": 6337,
       "relativeScore": 12,
@@ -4282,7 +4291,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 476,
+      "rank": 477,
       "name": "Intel Arc A380E",
       "score": 6290,
       "relativeScore": 12,
@@ -4291,7 +4300,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 477,
+      "rank": 478,
       "name": "Radeon Pro WX 7130",
       "score": 6271,
       "relativeScore": 12,
@@ -4300,7 +4309,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 478,
+      "rank": 479,
       "name": "Ryzen 7 6800HS with Radeon Graphics",
       "score": 6240,
       "relativeScore": 12,
@@ -4309,7 +4318,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 479,
+      "rank": 480,
       "name": "GRID P4-4Q",
       "score": 6235,
       "relativeScore": 12,
@@ -4318,16 +4327,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 480,
+      "rank": 481,
       "name": "GeForce MX570 A",
-      "score": 6226,
+      "score": 6223,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+MX570+A&id=4595",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 481,
+      "rank": 482,
       "name": "Ryzen 9 PRO 6950H with Radeon Graphics",
       "score": 6176,
       "relativeScore": 12,
@@ -4336,16 +4345,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 482,
+      "rank": 483,
       "name": "GeForce GTX 960",
-      "score": 6151,
+      "score": 6152,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+960&id=3114",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 483,
+      "rank": 484,
       "name": "RTX A500 Embedded GPU",
       "score": 6141,
       "relativeScore": 12,
@@ -4354,7 +4363,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 484,
+      "rank": 485,
       "name": "Quadro K5200",
       "score": 6134,
       "relativeScore": 12,
@@ -4363,7 +4372,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 485,
+      "rank": 486,
       "name": "Radeon R9 380X",
       "score": 6134,
       "relativeScore": 12,
@@ -4372,7 +4381,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 486,
+      "rank": 487,
       "name": "Intel Arc Pro 130T GPU",
       "score": 6127,
       "relativeScore": 12,
@@ -4381,7 +4390,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 487,
+      "rank": 488,
       "name": "Ryzen 9 6900HS with Radeon Graphics",
       "score": 6110,
       "relativeScore": 12,
@@ -4390,7 +4399,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 488,
+      "rank": 489,
       "name": "Radeon Ryzen 7 6800HS",
       "score": 6099,
       "relativeScore": 12,
@@ -4399,7 +4408,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 489,
+      "rank": 490,
       "name": "FirePro W9000",
       "score": 6099,
       "relativeScore": 12,
@@ -4408,7 +4417,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 490,
+      "rank": 491,
       "name": "Quadro M4000M",
       "score": 6098,
       "relativeScore": 12,
@@ -4417,25 +4426,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 491,
+      "rank": 492,
       "name": "Radeon RX 5500M",
-      "score": 6083,
+      "score": 6085,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+RX+5500M&id=4193",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 492,
+      "rank": 493,
       "name": "Radeon R9 280X",
-      "score": 6066,
+      "score": 6065,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+R9+280X&id=3466",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 493,
+      "rank": 494,
       "name": "Intel Arc Pro A30M",
       "score": 6063,
       "relativeScore": 12,
@@ -4444,25 +4453,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 494,
+      "rank": 495,
       "name": "Intel Arc 130T GPU",
-      "score": 6050,
+      "score": 6048,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+130T+GPU&id=5871",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 495,
+      "rank": 496,
       "name": "RTX A400",
-      "score": 5978,
+      "score": 5981,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=RTX+A400&id=5160",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 496,
+      "rank": 497,
       "name": "CMP 30HX",
       "score": 5967,
       "relativeScore": 12,
@@ -4471,25 +4480,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 497,
+      "rank": 498,
       "name": "GeForce GTX 770",
-      "score": 5964,
+      "score": 5963,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+770&id=2531",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 498,
+      "rank": 499,
       "name": "Radeon R9 380",
-      "score": 5963,
+      "score": 5962,
       "relativeScore": 12,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+R9+380&id=3460",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 499,
+      "rank": 500,
       "name": "Radeon Ryzen 7 6810U",
       "score": 5937,
       "relativeScore": 12,
@@ -4498,7 +4507,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 500,
+      "rank": 501,
       "name": "GRID P40-4Q",
       "score": 5926,
       "relativeScore": 12,
@@ -4507,7 +4516,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 501,
+      "rank": 502,
       "name": "GeForce GTX 1050 Ti (Mobile)",
       "score": 5918,
       "relativeScore": 12,
@@ -4516,7 +4525,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 502,
+      "rank": 503,
+      "name": "Radeon Pro 5300M",
+      "score": 5847,
+      "relativeScore": 11,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Pro+5300M&id=4172",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 504,
       "name": "RadeonT 760M",
       "score": 5846,
       "relativeScore": 11,
@@ -4525,7 +4543,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 503,
+      "rank": 505,
       "name": "A40-3Q",
       "score": 5842,
       "relativeScore": 11,
@@ -4534,16 +4552,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 504,
-      "name": "Radeon Pro 5300M",
-      "score": 5834,
-      "relativeScore": 11,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Pro+5300M&id=4172",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 505,
+      "rank": 506,
       "name": "Matrox LUMA A380P",
       "score": 5811,
       "relativeScore": 11,
@@ -4552,7 +4561,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 506,
+      "rank": 507,
       "name": "A40-8Q",
       "score": 5793,
       "relativeScore": 11,
@@ -4561,7 +4570,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 507,
+      "rank": 508,
       "name": "Ryzen 7 PRO 6850H with Radeon Graphics",
       "score": 5791,
       "relativeScore": 11,
@@ -4570,7 +4579,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 508,
+      "rank": 509,
       "name": "Intel Arc Pro",
       "score": 5789,
       "relativeScore": 11,
@@ -4579,7 +4588,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 509,
+      "rank": 510,
       "name": "Intel Arc Pro A40/A50",
       "score": 5774,
       "relativeScore": 11,
@@ -4588,7 +4597,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 510,
+      "rank": 511,
       "name": "Ryzen 9 PRO 6950H",
       "score": 5759,
       "relativeScore": 11,
@@ -4597,7 +4606,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 511,
+      "rank": 512,
       "name": "Tesla K80",
       "score": 5754,
       "relativeScore": 11,
@@ -4606,7 +4615,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 512,
+      "rank": 513,
       "name": "Radeon 680M Ryzen 9 6900HX",
       "score": 5744,
       "relativeScore": 11,
@@ -4615,7 +4624,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 513,
+      "rank": 514,
       "name": "GeForce MX570",
       "score": 5736,
       "relativeScore": 11,
@@ -4624,16 +4633,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 514,
+      "rank": 515,
       "name": "GeForce GTX 970M",
-      "score": 5717,
+      "score": 5718,
       "relativeScore": 11,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+970M&id=2981",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 515,
+      "rank": 516,
       "name": "Radeon E9550",
       "score": 5693,
       "relativeScore": 11,
@@ -4642,7 +4651,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 516,
+      "rank": 517,
       "name": "RadeonT 680M",
       "score": 5680,
       "relativeScore": 11,
@@ -4651,7 +4660,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 517,
+      "rank": 518,
       "name": "Eng Sample: 100-000000560-40_Y",
       "score": 5656,
       "relativeScore": 11,
@@ -4660,7 +4669,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 518,
+      "rank": 519,
       "name": "RadeonT 680M Ryzen 7 7735HS",
       "score": 5653,
       "relativeScore": 11,
@@ -4669,7 +4678,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 519,
+      "rank": 520,
       "name": "Intel Arc 140T",
       "score": 5635,
       "relativeScore": 11,
@@ -4678,7 +4687,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 520,
+      "rank": 521,
       "name": "Radeon Eng Sample: 100-000000544-40_Y",
       "score": 5630,
       "relativeScore": 11,
@@ -4687,7 +4696,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 521,
+      "rank": 522,
       "name": "Radeon Ryzen 9 PRO 6950H",
       "score": 5622,
       "relativeScore": 11,
@@ -4696,25 +4705,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 522,
+      "rank": 523,
       "name": "GeForce GTX 680",
-      "score": 5617,
+      "score": 5619,
       "relativeScore": 11,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+680&id=41",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 523,
-      "name": "Qualcomm Adreno X2-85 GPU",
-      "score": 5614,
+      "rank": 524,
+      "name": "Radeon Ryzen 7 7736U",
+      "score": 5601,
       "relativeScore": 11,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Qualcomm+Adreno+X2-85+GPU&id=8975",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+7+7736U&id=4722",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 524,
+      "rank": 525,
       "name": "Barco MXRV-3100",
       "score": 5599,
       "relativeScore": 11,
@@ -4723,16 +4732,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 525,
-      "name": "Radeon Ryzen 7 7736U",
-      "score": 5584,
+      "rank": 526,
+      "name": "Qualcomm Adreno X2-85 GPU",
+      "score": 5588,
       "relativeScore": 11,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+7+7736U&id=4722",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Qualcomm+Adreno+X2-85+GPU&id=8975",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 526,
+      "rank": 527,
       "name": "Radeon PRO Ryzen 7 PRO 6850U",
       "score": 5583,
       "relativeScore": 11,
@@ -4741,7 +4750,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 527,
+      "rank": 528,
       "name": "Ryzen 7 PRO 6850U",
       "score": 5581,
       "relativeScore": 11,
@@ -4750,7 +4759,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 528,
+      "rank": 529,
       "name": "Radeon HD 7990",
       "score": 5566,
       "relativeScore": 11,
@@ -4759,7 +4768,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 529,
+      "rank": 530,
       "name": "Radeon PRO W6300",
       "score": 5560,
       "relativeScore": 11,
@@ -4768,7 +4777,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 530,
+      "rank": 531,
       "name": "Radeon TM",
       "score": 5559,
       "relativeScore": 11,
@@ -4777,7 +4786,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 531,
+      "rank": 532,
       "name": "Radeon R9 285 / 380",
       "score": 5550,
       "relativeScore": 11,
@@ -4786,7 +4795,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 532,
+      "rank": 533,
       "name": "GRID P40-12Q",
       "score": 5540,
       "relativeScore": 11,
@@ -4795,16 +4804,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 533,
+      "rank": 534,
       "name": "Radeon R9 280",
-      "score": 5533,
+      "score": 5534,
       "relativeScore": 11,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+R9+280&id=3465",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 534,
+      "rank": 535,
       "name": "GRID M60-8A",
       "score": 5523,
       "relativeScore": 11,
@@ -4813,7 +4822,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 535,
+      "rank": 536,
       "name": "Radeon Pro WX 5100",
       "score": 5513,
       "relativeScore": 11,
@@ -4822,7 +4831,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 536,
+      "rank": 537,
       "name": "Quadro M3000M",
       "score": 5510,
       "relativeScore": 11,
@@ -4831,7 +4840,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 537,
+      "rank": 538,
       "name": "Radeon Ryzen 7 PRO 6850H",
       "score": 5509,
       "relativeScore": 11,
@@ -4840,7 +4849,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 538,
+      "rank": 539,
       "name": "GeForce GTX 690",
       "score": 5492,
       "relativeScore": 11,
@@ -4849,16 +4858,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 539,
+      "rank": 540,
       "name": "Intel Arc",
-      "score": 5479,
+      "score": 5480,
       "relativeScore": 11,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc&id=4955",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 540,
+      "rank": 541,
       "name": "GeForce GTX 760 Ti OEM",
       "score": 5474,
       "relativeScore": 11,
@@ -4867,7 +4876,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 541,
+      "rank": 542,
       "name": "L2",
       "score": 5467,
       "relativeScore": 11,
@@ -4876,7 +4885,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 542,
+      "rank": 543,
       "name": "Ryzen 7 6800HS Creator Edition",
       "score": 5465,
       "relativeScore": 11,
@@ -4885,7 +4894,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 543,
+      "rank": 544,
       "name": "Intel Arc A310",
       "score": 5463,
       "relativeScore": 11,
@@ -4894,7 +4903,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 544,
+      "rank": 545,
       "name": "Radeon RX 6300",
       "score": 5407,
       "relativeScore": 11,
@@ -4903,7 +4912,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 545,
+      "rank": 546,
       "name": "Radeon RX 5300M",
       "score": 5397,
       "relativeScore": 11,
@@ -4912,7 +4921,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 546,
+      "rank": 547,
       "name": "GeForce GTX 670",
       "score": 5370,
       "relativeScore": 10,
@@ -4921,7 +4930,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 547,
+      "rank": 548,
       "name": "Radeon RX 6300M",
       "score": 5363,
       "relativeScore": 10,
@@ -4930,7 +4939,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 548,
+      "rank": 549,
       "name": "Quadro P2000 with Max-Q Design",
       "score": 5359,
       "relativeScore": 10,
@@ -4939,7 +4948,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 549,
+      "rank": 550,
       "name": "Radeon Ryzen 7 6800HS Creator Edition",
       "score": 5354,
       "relativeScore": 10,
@@ -4948,16 +4957,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 550,
+      "rank": 551,
       "name": "GeForce GTX 950",
-      "score": 5353,
+      "score": 5354,
       "relativeScore": 10,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+950&id=3295",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 551,
+      "rank": 552,
       "name": "GeForce GTX 1050 Ti with Max-Q Design",
       "score": 5313,
       "relativeScore": 10,
@@ -4966,7 +4975,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 552,
+      "rank": 553,
       "name": "GeForce GTX 760 Ti",
       "score": 5307,
       "relativeScore": 10,
@@ -4975,7 +4984,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 553,
+      "rank": 554,
       "name": "Ryzen 9 5900HS with Radeon Graphics",
       "score": 5299,
       "relativeScore": 10,
@@ -4984,7 +4993,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 554,
+      "rank": 555,
       "name": "RTX5000-Ada-4Q",
       "score": 5298,
       "relativeScore": 10,
@@ -4993,7 +5002,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 555,
+      "rank": 556,
       "name": "Radeon Ryzen 7 7735H",
       "score": 5297,
       "relativeScore": 10,
@@ -5002,7 +5011,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 556,
+      "rank": 557,
       "name": "L40S-8Q",
       "score": 5288,
       "relativeScore": 10,
@@ -5011,7 +5020,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 557,
+      "rank": 558,
       "name": "GRID P4-8Q",
       "score": 5283,
       "relativeScore": 10,
@@ -5020,7 +5029,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 558,
+      "rank": 559,
       "name": "Radeon 610M Ryzen 9 7845HX",
       "score": 5283,
       "relativeScore": 10,
@@ -5029,7 +5038,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 559,
+      "rank": 560,
       "name": "A16",
       "score": 5281,
       "relativeScore": 10,
@@ -5038,16 +5047,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 560,
+      "rank": 561,
       "name": "Radeon 760M",
-      "score": 5276,
+      "score": 5274,
       "relativeScore": 10,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+760M&id=4902",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 561,
+      "rank": 562,
       "name": "Ryzen 7 6800H",
       "score": 5260,
       "relativeScore": 10,
@@ -5056,7 +5065,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 562,
+      "rank": 563,
       "name": "Radeon HD 7970 / R9 280X",
       "score": 5248,
       "relativeScore": 10,
@@ -5065,7 +5074,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 563,
+      "rank": 564,
       "name": "Ryzen 7 6800HS",
       "score": 5237,
       "relativeScore": 10,
@@ -5074,7 +5083,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 564,
+      "rank": 565,
       "name": "Radeon Pro Vega 20",
       "score": 5219,
       "relativeScore": 10,
@@ -5083,7 +5092,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 565,
+      "rank": 566,
       "name": "Radeon HD 8990",
       "score": 5214,
       "relativeScore": 10,
@@ -5092,7 +5101,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 566,
+      "rank": 567,
       "name": "GRID M60-2Q",
       "score": 5203,
       "relativeScore": 10,
@@ -5101,7 +5110,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 567,
+      "rank": 568,
       "name": "Radeon 960M",
       "score": 5192,
       "relativeScore": 10,
@@ -5110,7 +5119,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 568,
+      "rank": 569,
       "name": "Ryzen 7 7735HS with Radeon Graphics",
       "score": 5175,
       "relativeScore": 10,
@@ -5119,7 +5128,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 569,
+      "rank": 570,
       "name": "GRID RTX8000P-4Q",
       "score": 5174,
       "relativeScore": 10,
@@ -5128,7 +5137,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 570,
+      "rank": 571,
       "name": "Q12U-1",
       "score": 5164,
       "relativeScore": 10,
@@ -5137,16 +5146,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 571,
+      "rank": 572,
       "name": "Intel Arc 140V GPU",
-      "score": 5153,
+      "score": 5154,
       "relativeScore": 10,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+140V+GPU&id=5176",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 572,
+      "rank": 573,
       "name": "Radeon R9 M295X",
       "score": 5150,
       "relativeScore": 10,
@@ -5155,7 +5164,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 573,
+      "rank": 574,
       "name": "Ryzen 7 Pro 7735U with Radeon Graphics",
       "score": 5142,
       "relativeScore": 10,
@@ -5164,7 +5173,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 574,
+      "rank": 575,
       "name": "Ryzen 9 6900HX with Radeon Graphics",
       "score": 5129,
       "relativeScore": 10,
@@ -5173,7 +5182,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 575,
+      "rank": 576,
       "name": "Radeon R9 M395X",
       "score": 5122,
       "relativeScore": 10,
@@ -5182,7 +5191,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 576,
+      "rank": 577,
       "name": "GeForce GTX 1050 3GB",
       "score": 5119,
       "relativeScore": 10,
@@ -5191,7 +5200,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 577,
+      "rank": 578,
       "name": "Ryzen 7 PRO 6850U with Radeon Graphics",
       "score": 5116,
       "relativeScore": 10,
@@ -5200,7 +5209,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 578,
+      "rank": 579,
       "name": "Intel Arc A370M",
       "score": 5115,
       "relativeScore": 10,
@@ -5209,7 +5218,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 579,
+      "rank": 580,
       "name": "Ryzen 7 7735U with Radeon Graphics",
       "score": 5081,
       "relativeScore": 10,
@@ -5218,7 +5227,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 580,
+      "rank": 581,
       "name": "Ryzen 7 PRO 6860Z",
       "score": 5077,
       "relativeScore": 10,
@@ -5227,7 +5236,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 581,
+      "rank": 582,
       "name": "FirePro S9000",
       "score": 5059,
       "relativeScore": 10,
@@ -5236,7 +5245,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 582,
+      "rank": 583,
+      "name": "GeForce GTX 1050",
+      "score": 5057,
+      "relativeScore": 10,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1050&id=3596",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 584,
       "name": "Radeon Ryzen 7 PRO 6850HS",
       "score": 5057,
       "relativeScore": 10,
@@ -5245,16 +5263,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 583,
-      "name": "GeForce GTX 1050",
-      "score": 5056,
-      "relativeScore": 10,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1050&id=3596",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 584,
+      "rank": 585,
       "name": "L40S-3A",
       "score": 5054,
       "relativeScore": 10,
@@ -5263,7 +5272,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 585,
+      "rank": 586,
       "name": "FirePro W7100",
       "score": 5053,
       "relativeScore": 10,
@@ -5272,7 +5281,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 586,
+      "rank": 587,
       "name": "EIZO MED-XN44",
       "score": 5049,
       "relativeScore": 10,
@@ -5281,7 +5290,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 587,
+      "rank": 588,
       "name": "A40-12Q",
       "score": 5025,
       "relativeScore": 10,
@@ -5290,7 +5299,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 588,
+      "rank": 589,
       "name": "EIZO Quadro MED-XN51LP",
       "score": 5012,
       "relativeScore": 10,
@@ -5299,7 +5308,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 589,
+      "rank": 590,
       "name": "Ryzen 7 6800U",
       "score": 5006,
       "relativeScore": 10,
@@ -5308,7 +5317,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 590,
+      "rank": 591,
       "name": "RTX Pro 6000 Blackwell DC-24Q",
       "score": 4988,
       "relativeScore": 10,
@@ -5317,7 +5326,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 591,
+      "rank": 592,
       "name": "Radeon Ryzen 7 PRO 6850U",
       "score": 4988,
       "relativeScore": 10,
@@ -5326,7 +5335,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "A40",
       "score": 4973,
       "relativeScore": 10,
@@ -5335,7 +5344,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 593,
+      "rank": 594,
       "name": "GeForce GTX 1630",
       "score": 4967,
       "relativeScore": 10,
@@ -5344,7 +5353,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 594,
+      "rank": 595,
       "name": "Ryzen 7 6800H with Radeon Graphics",
       "score": 4960,
       "relativeScore": 10,
@@ -5353,7 +5362,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 595,
+      "rank": 596,
       "name": "Barco MXRT 7600",
       "score": 4944,
       "relativeScore": 10,
@@ -5362,7 +5371,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 596,
+      "rank": 597,
       "name": "RTXA5000-8Q",
       "score": 4916,
       "relativeScore": 10,
@@ -5371,7 +5380,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 597,
+      "rank": 598,
       "name": "Radeon R9 M395",
       "score": 4912,
       "relativeScore": 10,
@@ -5380,7 +5389,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 598,
+      "rank": 599,
       "name": "FirePro S9050",
       "score": 4901,
       "relativeScore": 10,
@@ -5389,16 +5398,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 599,
+      "rank": 600,
       "name": "Radeon 860M",
-      "score": 4883,
+      "score": 4881,
       "relativeScore": 9,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+860M&id=5320",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 600,
+      "rank": 601,
       "name": "Intel Arc A310 LP",
       "score": 4871,
       "relativeScore": 9,
@@ -5407,7 +5416,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 601,
+      "rank": 602,
       "name": "Ryzen 7 PRO 6860Z with Radeon Graphics",
       "score": 4869,
       "relativeScore": 9,
@@ -5416,7 +5425,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 602,
+      "rank": 603,
       "name": "Radeon Ryzen 7 6800H",
       "score": 4866,
       "relativeScore": 9,
@@ -5425,7 +5434,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 603,
+      "rank": 604,
       "name": "Radeon R9 270X",
       "score": 4864,
       "relativeScore": 9,
@@ -5434,7 +5443,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 604,
+      "rank": 605,
       "name": "L40-3Q",
       "score": 4858,
       "relativeScore": 9,
@@ -5443,7 +5452,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 605,
+      "rank": 606,
       "name": "DisplayLink USB Device Ryzen 9 6900HX",
       "score": 4857,
       "relativeScore": 9,
@@ -5452,7 +5461,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 606,
+      "rank": 607,
       "name": "Intel Arc 140V GPU RI",
       "score": 4832,
       "relativeScore": 9,
@@ -5461,7 +5470,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 607,
+      "rank": 608,
       "name": "GeForce GTX 760",
       "score": 4826,
       "relativeScore": 9,
@@ -5470,7 +5479,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 608,
+      "rank": 609,
       "name": "Radeon Pro Vega 16",
       "score": 4809,
       "relativeScore": 9,
@@ -5479,7 +5488,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 609,
+      "rank": 610,
       "name": "DisplayLink USB Device Ryzen 7 7735HS",
       "score": 4803,
       "relativeScore": 9,
@@ -5488,7 +5497,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 610,
+      "rank": 611,
       "name": "RTXA5000-24Q",
       "score": 4803,
       "relativeScore": 9,
@@ -5497,7 +5506,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 611,
+      "rank": 612,
+      "name": "Radeon Ryzen Z2 Go",
+      "score": 4787,
+      "relativeScore": 9,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+Z2+Go&id=5988",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 613,
       "name": "GRID RTX6000P-6Q",
       "score": 4777,
       "relativeScore": 9,
@@ -5506,7 +5524,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 612,
+      "rank": 614,
       "name": "A16-8Q",
       "score": 4769,
       "relativeScore": 9,
@@ -5515,7 +5533,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 613,
+      "rank": 615,
       "name": "L4-24Q",
       "score": 4767,
       "relativeScore": 9,
@@ -5524,7 +5542,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 614,
+      "rank": 616,
       "name": "Radeon HD 7950 / R9 280",
       "score": 4765,
       "relativeScore": 9,
@@ -5533,7 +5551,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 615,
+      "rank": 617,
       "name": "Ryzen 7 6800U with Radeon Graphics",
       "score": 4760,
       "relativeScore": 9,
@@ -5542,16 +5560,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 616,
-      "name": "Radeon Ryzen 7 7735HS",
-      "score": 4757,
-      "relativeScore": 9,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+7+7735HS&id=4692",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 617,
+      "rank": 618,
       "name": "Radeon Pro WX Vega M GL",
       "score": 4757,
       "relativeScore": 9,
@@ -5560,7 +5569,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 618,
+      "rank": 619,
       "name": "GRID T4-8Q",
       "score": 4753,
       "relativeScore": 9,
@@ -5569,16 +5578,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 619,
-      "name": "Radeon Ryzen Z2 Go",
-      "score": 4736,
+      "rank": 620,
+      "name": "Radeon Ryzen 7 7735HS",
+      "score": 4753,
       "relativeScore": 9,
       "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+Z2+Go&id=5988",
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+7+7735HS&id=4692",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 620,
+      "rank": 621,
       "name": "FirePro S7000",
       "score": 4732,
       "relativeScore": 9,
@@ -5587,7 +5596,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 621,
+      "rank": 622,
       "name": "L4-4Q",
       "score": 4728,
       "relativeScore": 9,
@@ -5596,7 +5605,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 622,
+      "rank": 623,
       "name": "Radeon Sky 500",
       "score": 4723,
       "relativeScore": 9,
@@ -5605,7 +5614,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 623,
+      "rank": 624,
       "name": "Radeon R9 370",
       "score": 4722,
       "relativeScore": 9,
@@ -5614,7 +5623,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 624,
+      "rank": 625,
       "name": "L40-6Q",
       "score": 4718,
       "relativeScore": 9,
@@ -5623,16 +5632,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 625,
+      "rank": 626,
       "name": "T550 Laptop GPU",
-      "score": 4716,
+      "score": 4717,
       "relativeScore": 9,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=T550+Laptop+GPU&id=4520",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 626,
+      "rank": 627,
       "name": "Tesla K20Xm",
       "score": 4714,
       "relativeScore": 9,
@@ -5641,7 +5650,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 627,
+      "rank": 628,
       "name": "Ryzen 9 PRO 6950HS with Radeon Graphics",
       "score": 4705,
       "relativeScore": 9,
@@ -5650,7 +5659,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 628,
+      "rank": 629,
       "name": "A40-16Q",
       "score": 4685,
       "relativeScore": 9,
@@ -5659,7 +5668,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 629,
+      "rank": 630,
       "name": "L40-16Q",
       "score": 4683,
       "relativeScore": 9,
@@ -5668,7 +5677,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 630,
+      "rank": 631,
       "name": "RTXA5000-12Q",
       "score": 4681,
       "relativeScore": 9,
@@ -5677,7 +5686,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 631,
+      "rank": 632,
       "name": "RTX6000-Ada-4Q",
       "score": 4678,
       "relativeScore": 9,
@@ -5686,7 +5695,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 632,
+      "rank": 633,
       "name": "GRID V100D-2Q",
       "score": 4668,
       "relativeScore": 9,
@@ -5695,7 +5704,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Intel Arc 130V GPU RI",
       "score": 4666,
       "relativeScore": 9,
@@ -5704,7 +5713,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 634,
+      "rank": 635,
       "name": "GeForce GTX 580",
       "score": 4642,
       "relativeScore": 9,
@@ -5713,7 +5722,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 635,
+      "rank": 636,
       "name": "GRID P100-16Q",
       "score": 4626,
       "relativeScore": 9,
@@ -5722,7 +5731,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 636,
+      "rank": 637,
       "name": "Radeon Ryzen 9 6900HS Creator Edition",
       "score": 4595,
       "relativeScore": 9,
@@ -5731,7 +5740,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 637,
+      "rank": 638,
       "name": "Radeon HD 7870",
       "score": 4568,
       "relativeScore": 9,
@@ -5740,7 +5749,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 638,
+      "rank": 639,
       "name": "B8DKMDAP",
       "score": 4557,
       "relativeScore": 9,
@@ -5749,16 +5758,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 639,
+      "rank": 640,
       "name": "Quadro P1000",
-      "score": 4546,
+      "score": 4547,
       "relativeScore": 9,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+P1000&id=3727",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 640,
+      "rank": 641,
       "name": "Radeon Pro 465",
       "score": 4538,
       "relativeScore": 9,
@@ -5767,7 +5776,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 641,
+      "rank": 642,
       "name": "FirePro S10000",
       "score": 4537,
       "relativeScore": 9,
@@ -5776,7 +5785,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 642,
+      "rank": 643,
       "name": "Radeon Ryzen 7 PRO 6860Z",
       "score": 4536,
       "relativeScore": 9,
@@ -5785,16 +5794,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 643,
+      "rank": 644,
       "name": "Intel Arc 130V GPU",
-      "score": 4520,
+      "score": 4521,
       "relativeScore": 9,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+Arc+130V+GPU&id=5185",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 644,
+      "rank": 645,
       "name": "GRID RTX6000-8Q",
       "score": 4514,
       "relativeScore": 9,
@@ -5803,7 +5812,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 645,
+      "rank": 646,
       "name": "Tesla K40c",
       "score": 4495,
       "relativeScore": 9,
@@ -5812,7 +5821,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 646,
+      "rank": 647,
       "name": "GRID T4-16Q",
       "score": 4490,
       "relativeScore": 9,
@@ -5821,7 +5830,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 647,
+      "rank": 648,
       "name": "Radeon R7 370",
       "score": 4479,
       "relativeScore": 9,
@@ -5830,7 +5839,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 648,
+      "rank": 649,
       "name": "GeForce GTX 1050 (Mobile)",
       "score": 4463,
       "relativeScore": 9,
@@ -5839,7 +5848,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 649,
+      "rank": 650,
       "name": "Radeon Ryzen 7 7735U",
       "score": 4456,
       "relativeScore": 9,
@@ -5848,7 +5857,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 650,
+      "rank": 651,
       "name": "DisplayLink USB Device Ryzen 7 6800H",
       "score": 4445,
       "relativeScore": 9,
@@ -5857,7 +5866,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 651,
+      "rank": 652,
       "name": "Radeon Ryzen 9 PRO 6950HS",
       "score": 4440,
       "relativeScore": 9,
@@ -5866,7 +5875,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 652,
+      "rank": 653,
       "name": "L4-2Q",
       "score": 4435,
       "relativeScore": 9,
@@ -5875,7 +5884,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 653,
+      "rank": 654,
       "name": "Tesla K20m",
       "score": 4432,
       "relativeScore": 9,
@@ -5884,7 +5893,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 654,
+      "rank": 655,
       "name": "GRID P6-4Q",
       "score": 4429,
       "relativeScore": 9,
@@ -5893,7 +5902,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 655,
+      "rank": 656,
       "name": "A2-4Q",
       "score": 4423,
       "relativeScore": 9,
@@ -5902,16 +5911,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 656,
+      "rank": 657,
       "name": "Radeon 680M Ryzen 7 7735HS",
-      "score": 4418,
+      "score": 4423,
       "relativeScore": 9,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+680M+Ryzen+7+7735HS&id=4884",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 657,
+      "rank": 658,
       "name": "GeForce GTX 660 Ti",
       "score": 4418,
       "relativeScore": 9,
@@ -5920,16 +5929,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 658,
+      "rank": 659,
       "name": "NVIDIA A40-4Q",
       "score": 4407,
-      "relativeScore": 8,
+      "relativeScore": 9,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=NVIDIA+A40-4Q&id=4643",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 659,
+      "rank": 660,
       "name": "DisplayLink USB Device Ryzen 7 PRO 6850U",
       "score": 4381,
       "relativeScore": 8,
@@ -5938,7 +5947,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 660,
+      "rank": 661,
       "name": "L40S-3Q",
       "score": 4365,
       "relativeScore": 8,
@@ -5947,7 +5956,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 661,
+      "rank": 662,
       "name": "FirePro W7000 Adapter",
       "score": 4360,
       "relativeScore": 8,
@@ -5956,7 +5965,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 662,
+      "rank": 663,
       "name": "Radeon Eng Sample: 100-000000536-40_Y",
       "score": 4347,
       "relativeScore": 8,
@@ -5965,7 +5974,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 663,
+      "rank": 664,
       "name": "A16-8A",
       "score": 4342,
       "relativeScore": 8,
@@ -5974,7 +5983,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 664,
+      "rank": 665,
       "name": "GRID GTX P40-6",
       "score": 4340,
       "relativeScore": 8,
@@ -5983,7 +5992,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 665,
+      "rank": 666,
       "name": "PCI\\VEN_1002&DEV_164E&SUBSYS_D0001458&REV_C7 Ryzen",
       "score": 4339,
       "relativeScore": 8,
@@ -5992,7 +6001,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 666,
+      "rank": 667,
       "name": "NVIDIA A40-12Q",
       "score": 4336,
       "relativeScore": 8,
@@ -6001,21 +6010,12 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 667,
+      "rank": 668,
       "name": "Quadro K4200",
       "score": 4326,
       "relativeScore": 8,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+K4200&id=2944",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 668,
-      "name": "GeForce MX550",
-      "score": 4319,
-      "relativeScore": 8,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+MX550&id=4493",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -6029,6 +6029,15 @@
     },
     {
       "rank": 670,
+      "name": "GeForce MX550",
+      "score": 4317,
+      "relativeScore": 8,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+MX550&id=4493",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 671,
       "name": "Radeon R9 270",
       "score": 4314,
       "relativeScore": 8,
@@ -6037,7 +6046,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 671,
+      "rank": 672,
       "name": "Radeon Pro W5500M",
       "score": 4293,
       "relativeScore": 8,
@@ -6046,7 +6055,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 672,
+      "rank": 673,
       "name": "GRID RTX6000P-4Q",
       "score": 4283,
       "relativeScore": 8,
@@ -6055,7 +6064,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 673,
+      "rank": 674,
       "name": "GRID V100DX-8Q",
       "score": 4276,
       "relativeScore": 8,
@@ -6064,7 +6073,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 674,
+      "rank": 675,
       "name": "Radeon R9 270 / R7 370",
       "score": 4260,
       "relativeScore": 8,
@@ -6073,7 +6082,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 675,
+      "rank": 676,
       "name": "NVIDIA A40-8Q",
       "score": 4252,
       "relativeScore": 8,
@@ -6082,16 +6091,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 676,
+      "rank": 677,
       "name": "Quadro M2200",
-      "score": 4245,
+      "score": 4241,
       "relativeScore": 8,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+M2200&id=3732",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 677,
+      "rank": 678,
       "name": "RTXA6000-8Q",
       "score": 4237,
       "relativeScore": 8,
@@ -6100,7 +6109,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 678,
+      "rank": 679,
       "name": "Radeon Ryzen 7 6800U",
       "score": 4229,
       "relativeScore": 8,
@@ -6109,7 +6118,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 679,
+      "rank": 680,
       "name": "Eng Sample: 100-000000561-40_Y",
       "score": 4206,
       "relativeScore": 8,
@@ -6118,7 +6127,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 680,
+      "rank": 681,
       "name": "GRID RTX8000P-12A",
       "score": 4166,
       "relativeScore": 8,
@@ -6127,7 +6136,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 681,
+      "rank": 682,
       "name": "GRID V100D-8Q",
       "score": 4156,
       "relativeScore": 8,
@@ -6136,7 +6145,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 682,
+      "rank": 683,
       "name": "L4-6Q",
       "score": 4148,
       "relativeScore": 8,
@@ -6145,7 +6154,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 683,
+      "rank": 684,
       "name": "Radeon PRO Ryzen 5 PRO 6650U",
       "score": 4140,
       "relativeScore": 8,
@@ -6154,7 +6163,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 684,
+      "rank": 685,
       "name": "Winsta0\\\\Default",
       "score": 4125,
       "relativeScore": 8,
@@ -6163,7 +6172,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 685,
+      "rank": 686,
       "name": "T400E",
       "score": 4109,
       "relativeScore": 8,
@@ -6172,7 +6181,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 686,
+      "rank": 687,
       "name": "Radeon RX 460",
       "score": 4098,
       "relativeScore": 8,
@@ -6181,7 +6190,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 687,
+      "rank": 688,
       "name": "FirePro W8000",
       "score": 4092,
       "relativeScore": 8,
@@ -6190,7 +6199,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 688,
+      "rank": 689,
       "name": "Ryzen 7 PRO 6850HS with Radeon Graphics",
       "score": 4087,
       "relativeScore": 8,
@@ -6199,7 +6208,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 689,
+      "rank": 690,
       "name": "Radeon HD 7870 XT",
       "score": 4082,
       "relativeScore": 8,
@@ -6208,7 +6217,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 690,
+      "rank": 691,
       "name": "GeForce GTX 480",
       "score": 4078,
       "relativeScore": 8,
@@ -6217,18 +6226,9 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 691,
-      "name": "Radeon Ryzen 7 170",
-      "score": 4071,
-      "relativeScore": 8,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+7+170&id=8107",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
       "rank": 692,
       "name": "Quadro M2000",
-      "score": 4052,
+      "score": 4053,
       "relativeScore": 8,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+M2000&id=3512",
@@ -6245,6 +6245,15 @@
     },
     {
       "rank": 694,
+      "name": "Radeon Ryzen 7 170",
+      "score": 4050,
+      "relativeScore": 8,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+7+170&id=8107",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 695,
       "name": "GeForce GTX 660",
       "score": 4043,
       "relativeScore": 8,
@@ -6253,7 +6262,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 695,
+      "rank": 696,
       "name": "Radeon HD 7800-serie",
       "score": 4029,
       "relativeScore": 8,
@@ -6262,7 +6271,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 696,
+      "rank": 697,
       "name": "CMP 50HX",
       "score": 4024,
       "relativeScore": 8,
@@ -6271,7 +6280,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 697,
+      "rank": 698,
+      "name": "Quadro K5000",
+      "score": 4016,
+      "relativeScore": 8,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+K5000&id=2258",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 699,
       "name": "GeForce GTX 775M",
       "score": 4015,
       "relativeScore": 8,
@@ -6280,16 +6298,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 698,
-      "name": "Quadro K5000",
-      "score": 4012,
-      "relativeScore": 8,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+K5000&id=2258",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 699,
+      "rank": 700,
       "name": "A40-4Q",
       "score": 3978,
       "relativeScore": 8,
@@ -6298,7 +6307,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 700,
+      "rank": 701,
       "name": "Radeon 680M Ryzen 7 170",
       "score": 3978,
       "relativeScore": 8,
@@ -6307,7 +6316,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 701,
+      "rank": 702,
       "name": "Radeon Eng Sample: 100-000000263-50_Y",
       "score": 3975,
       "relativeScore": 8,
@@ -6316,7 +6325,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 702,
+      "rank": 703,
       "name": "Radeon RX Vega M GL",
       "score": 3972,
       "relativeScore": 8,
@@ -6325,7 +6334,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 703,
+      "rank": 704,
       "name": "GRID RTX8000-4Q",
       "score": 3961,
       "relativeScore": 8,
@@ -6334,16 +6343,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 704,
+      "rank": 705,
       "name": "Radeon Ryzen 5 PRO 6650H",
-      "score": 3948,
+      "score": 3951,
       "relativeScore": 8,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+5+PRO+6650H&id=4858",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 705,
+      "rank": 706,
       "name": "GeForce GTX 570",
       "score": 3943,
       "relativeScore": 8,
@@ -6352,7 +6361,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 706,
+      "rank": 707,
       "name": "MacroSilicon USB Display Ryzen 7 6800U",
       "score": 3940,
       "relativeScore": 8,
@@ -6361,7 +6370,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 707,
+      "rank": 708,
       "name": "A16-2Q",
       "score": 3926,
       "relativeScore": 8,
@@ -6370,7 +6379,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 708,
+      "rank": 709,
       "name": "GRID P6-2Q",
       "score": 3926,
       "relativeScore": 8,
@@ -6379,7 +6388,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 709,
+      "rank": 710,
       "name": "Radeon R9 M390X",
       "score": 3918,
       "relativeScore": 8,
@@ -6388,7 +6397,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 710,
+      "rank": 711,
       "name": "GeForce GTX 780M",
       "score": 3918,
       "relativeScore": 8,
@@ -6397,16 +6406,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 711,
+      "rank": 712,
       "name": "Radeon Ryzen 7 Pro 7735U",
-      "score": 3914,
+      "score": 3909,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+7+Pro+7735U&id=4977",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 712,
+      "rank": 713,
       "name": "Radeon HD 7850",
       "score": 3908,
       "relativeScore": 7,
@@ -6415,7 +6424,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 713,
+      "rank": 714,
       "name": "Radeon 680M",
       "score": 3903,
       "relativeScore": 7,
@@ -6424,7 +6433,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 714,
+      "rank": 715,
       "name": "GeForce GTX 750 Ti",
       "score": 3900,
       "relativeScore": 7,
@@ -6433,7 +6442,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 715,
+      "rank": 716,
       "name": "GeForce GTX 965M",
       "score": 3887,
       "relativeScore": 7,
@@ -6442,16 +6451,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 716,
+      "rank": 717,
       "name": "GeForce GTX 1050 with Max-Q Design",
-      "score": 3887,
+      "score": 3885,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+1050+with+Max-Q+Design&id=3971",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 717,
+      "rank": 718,
       "name": "GeForce GTX 880M",
       "score": 3885,
       "relativeScore": 7,
@@ -6460,7 +6469,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 718,
+      "rank": 719,
       "name": "GRID M60-8Q",
       "score": 3884,
       "relativeScore": 7,
@@ -6469,7 +6478,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 719,
+      "rank": 720,
       "name": "Radeon HD 8970M",
       "score": 3876,
       "relativeScore": 7,
@@ -6478,7 +6487,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 720,
+      "rank": 721,
       "name": "Matrox LUMA A310F",
       "score": 3873,
       "relativeScore": 7,
@@ -6487,7 +6496,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 721,
+      "rank": 722,
       "name": "A16-16Q",
       "score": 3873,
       "relativeScore": 7,
@@ -6496,7 +6505,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 722,
+      "rank": 723,
       "name": "nVidia L40S-48Q",
       "score": 3869,
       "relativeScore": 7,
@@ -6505,7 +6514,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 723,
+      "rank": 724,
       "name": "P102-100",
       "score": 3855,
       "relativeScore": 7,
@@ -6514,7 +6523,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 724,
+      "rank": 725,
       "name": "A16-4Q",
       "score": 3854,
       "relativeScore": 7,
@@ -6523,7 +6532,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 725,
+      "rank": 726,
       "name": "GRID RTX8000P-2Q",
       "score": 3843,
       "relativeScore": 7,
@@ -6532,7 +6541,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 726,
+      "rank": 727,
       "name": "EIZO MED-XN43",
       "score": 3843,
       "relativeScore": 7,
@@ -6541,7 +6550,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 727,
+      "rank": 728,
       "name": "GRID P40-1Q",
       "score": 3839,
       "relativeScore": 7,
@@ -6550,7 +6559,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 728,
+      "rank": 729,
       "name": "GRID M60-4Q",
       "score": 3831,
       "relativeScore": 7,
@@ -6559,16 +6568,16 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 729,
+      "rank": 730,
       "name": "T400 4GB",
-      "score": 3812,
+      "score": 3813,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=T400+4GB&id=4512",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 730,
+      "rank": 731,
       "name": "GRID V100-2Q",
       "score": 3811,
       "relativeScore": 7,
@@ -6577,7 +6586,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 731,
+      "rank": 732,
       "name": "Radeon R9 M485X",
       "score": 3801,
       "relativeScore": 7,
@@ -6586,7 +6595,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 732,
+      "rank": 733,
       "name": "GeForce GTX 680MX",
       "score": 3799,
       "relativeScore": 7,
@@ -6595,7 +6604,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 733,
+      "rank": 734,
       "name": "GRID T4-2Q",
       "score": 3799,
       "relativeScore": 7,
@@ -6604,7 +6613,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 734,
+      "rank": 735,
       "name": "Radeon Ryzen 5 6600HS Creator Edition",
       "score": 3794,
       "relativeScore": 7,
@@ -6613,7 +6622,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 735,
+      "rank": 736,
       "name": "Radeon Instinct MI25 MxGPU",
       "score": 3792,
       "relativeScore": 7,
@@ -6622,7 +6631,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 736,
+      "rank": 737,
       "name": "FirePro S7150",
       "score": 3770,
       "relativeScore": 7,
@@ -6631,7 +6640,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 737,
+      "rank": 738,
       "name": "Barco MXRT 7500",
       "score": 3753,
       "relativeScore": 7,
@@ -6640,7 +6649,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 738,
+      "rank": 739,
       "name": "GRID T4-4Q",
       "score": 3751,
       "relativeScore": 7,
@@ -6649,7 +6658,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 739,
+      "rank": 740,
       "name": "Ryzen 5 Pro 7535U with Radeon Graphics",
       "score": 3750,
       "relativeScore": 7,
@@ -6658,7 +6667,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 740,
+      "rank": 741,
       "name": "Ryzen 5 PRO 6650H with Radeon Graphics",
       "score": 3727,
       "relativeScore": 7,
@@ -6667,25 +6676,25 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 741,
+      "rank": 742,
       "name": "Quadro P620",
-      "score": 3725,
+      "score": 3726,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Quadro+P620&id=3954",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 742,
+      "rank": 743,
       "name": "GeForce MX450",
-      "score": 3712,
+      "score": 3714,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+MX450&id=4296",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 743,
+      "rank": 744,
       "name": "GRID M60-1Q",
       "score": 3695,
       "relativeScore": 7,
@@ -6694,30 +6703,21 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 744,
+      "rank": 745,
       "name": "Radeon Pro WX 4100",
-      "score": 3695,
+      "score": 3692,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Pro+WX+4100&id=3694",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 745,
+      "rank": 746,
       "name": "Ryzen 5 6600HS Creator Edition",
       "score": 3691,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Ryzen+5+6600HS+Creator+Edition&id=4628",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 746,
-      "name": "Matrox LUMA A310",
-      "score": 3690,
-      "relativeScore": 7,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Matrox+LUMA+A310&id=4882",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
@@ -6731,6 +6731,15 @@
     },
     {
       "rank": 748,
+      "name": "Matrox LUMA A310",
+      "score": 3690,
+      "relativeScore": 7,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Matrox+LUMA+A310&id=4882",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 749,
       "name": "GRID P40-1B",
       "score": 3690,
       "relativeScore": 7,
@@ -6739,7 +6748,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 749,
+      "rank": 750,
       "name": "Ryzen 5 7535HS with Radeon Graphics",
       "score": 3680,
       "relativeScore": 7,
@@ -6748,7 +6757,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 750,
+      "rank": 751,
       "name": "Radeon Pro 560X",
       "score": 3678,
       "relativeScore": 7,
@@ -6757,7 +6766,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 751,
+      "rank": 752,
       "name": "L40S-12A",
       "score": 3660,
       "relativeScore": 7,
@@ -6766,7 +6775,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 752,
+      "rank": 753,
       "name": "Radeon 680M Ryzen 7 Pro 7735U",
       "score": 3652,
       "relativeScore": 7,
@@ -6775,7 +6784,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 753,
+      "rank": 754,
       "name": "Radeon RX 560X",
       "score": 3650,
       "relativeScore": 7,
@@ -6784,27 +6793,18 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 754,
+      "rank": 755,
       "name": "Radeon 840M",
-      "score": 3619,
+      "score": 3618,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+840M&id=6105",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 755,
-      "name": "NVIDIA T500",
-      "score": 3608,
-      "relativeScore": 7,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=NVIDIA+T500&id=4335",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
       "rank": 756,
       "name": "P104-100",
-      "score": 3602,
+      "score": 3617,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=P104-100&id=4206",
@@ -6812,6 +6812,15 @@
     },
     {
       "rank": 757,
+      "name": "NVIDIA T500",
+      "score": 3609,
+      "relativeScore": 7,
+      "priceUsd": null,
+      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=NVIDIA+T500&id=4335",
+      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
+    },
+    {
+      "rank": 758,
       "name": "T400",
       "score": 3601,
       "relativeScore": 7,
@@ -6820,7 +6829,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 758,
+      "rank": 759,
       "name": "GeForce GTX 870M",
       "score": 3581,
       "relativeScore": 7,
@@ -6829,7 +6838,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 759,
+      "rank": 760,
       "name": "Ryzen 5 6600H with Radeon Graphics",
       "score": 3580,
       "relativeScore": 7,
@@ -6838,7 +6847,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 760,
+      "rank": 761,
       "name": "GRID RTX8000-2Q",
       "score": 3574,
       "relativeScore": 7,
@@ -6847,7 +6856,7 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 761,
+      "rank": 762,
       "name": "Quadro K2200",
       "score": 3570,
       "relativeScore": 7,
@@ -6856,21 +6865,12 @@
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     },
     {
-      "rank": 762,
+      "rank": 763,
       "name": "GeForce GTX 680M KY_Bullet Edition",
       "score": 3569,
       "relativeScore": 7,
       "priceUsd": null,
       "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce+GTX+680M+KY_Bullet+Edition&id=3832",
-      "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
-    },
-    {
-      "rank": 763,
-      "name": "GRID M6-8Q",
-      "score": 3568,
-      "relativeScore": 7,
-      "priceUsd": null,
-      "url": "https://www.videocardbenchmark.net/gpu.php?gpu=GRID+M6-8Q&id=3867",
       "sourcePage": "https://www.videocardbenchmark.net/high_end_gpus.html"
     }
   ]
